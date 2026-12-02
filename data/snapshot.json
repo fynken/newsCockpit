@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T01:23:07+00:00",
+  "generated_at": "2026-12-02T11:40:18+00:00",
   "briefing": {
-    "captured_at": "2026-12-02T01:23:09+00:00",
+    "captured_at": "2026-12-02T11:40:20+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -17,23 +17,26 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Warren Buffett Dies at 96",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video",
+        "headline": "Legendary investor Warren Buffett dies",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
         "sources": [
           "BBC",
           "Bloomberg",
-          "CNBC",
           "Fortune",
           "Guardian",
           "MarketWatch",
-          "NPR",
-          "Seeking Alpha"
+          "NPR"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "BBC",
-            "headline": "Warren Buffett: Key milestones in the life of the billionaire investor",
+            "headline": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+            "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "BBC",
+            "headline": "Warren Buffett: Not your average billionaire",
             "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -43,48 +46,48 @@
           },
           {
             "source": "Bloomberg",
-            "headline": "Reflecting on Warren Buffett\u2019s Investing Legacy",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-02/reflecting-on-warren-buffett-s-investing-legacy-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Superstar Investor Warren Buffett Dies Aged 96",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Warren Buffett Dies at 96",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Warren Buffett, \u2018Oracle\u2019 to Legions of Investors, Dies at 96",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
-          },
-          {
-            "source": "CNBC",
-            "headline": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-            "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html"
+            "headline": "How Warren Buffett Influenced Chinese Investing",
+            "url": "https://www.bloomberg.com/news/videos/2026-12-02/how-warren-buffett-influenced-chinese-investing-video"
           },
           {
             "source": "Fortune",
-            "headline": "Warren Buffett, dead at 96, got rich by doing what most investors can\u2019t: changing his mind",
-            "url": "https://fortune.com/2026/12/01/warren-buffett-dies-secret-success-changing-his-mind/"
+            "headline": "Warren Buffett\u2019s most humbling lesson: Do the work",
+            "url": "https://fortune.com/2026/12/02/warren-buffett-death-age-quotes-investing-lessons/"
+          },
+          {
+            "source": "Guardian",
+            "headline": "Tributes pour in for famed investor Warren Buffett, who dies aged 96 \u2013 business live",
+            "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates"
+          },
+          {
+            "source": "Guardian",
+            "headline": "Paying cash and \u2018swimming naked\u2019: Warren Buffett\u2019s words of wisdom",
+            "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-business-letters-advice"
+          },
+          {
+            "source": "MarketWatch",
+            "headline": "Remembering Warren Buffett, from the bets that made him famous to his investment plan for his wife",
+            "url": "https://www.marketwatch.com/story/remembering-warren-buffett-from-the-bets-that-made-him-famous-to-his-investment-plan-for-his-wife-795486b4?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-02T01:10:27+00:00"
+        "published": "2026-12-02T11:00:46+00:00"
       },
       {
-        "headline": "House leaders question Jensen Huang over affair with alleged Chinese spy",
-        "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair",
+        "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
         "sources": [
           "BBC",
           "CNBC",
-          "Guardian",
-          "MarketWatch"
+          "Fortune",
+          "Guardian"
         ],
         "corroborated": true,
         "variants": [
+          {
+            "source": "BBC",
+            "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+            "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+          },
           {
             "source": "BBC",
             "headline": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
@@ -92,35 +95,44 @@
           },
           {
             "source": "CNBC",
+            "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+            "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
+            "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
+          },
+          {
+            "source": "CNBC",
             "headline": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
             "url": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html"
           },
           {
-            "source": "CNBC",
-            "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-            "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+            "source": "Fortune",
+            "headline": "\u201cWillful blindness\u201d: Huang admits he knew chips were being smuggled to China and that he left his phone unattended with suspected spy",
+            "url": "https://fortune.com/2026/12/02/jensen-huang-chips-smuggled-china-left-phone-unattended-suspected-spy/"
+          },
+          {
+            "source": "Fortune",
+            "headline": "Jensen Huang and the founder put: why investors may be mispricing key person risk",
+            "url": "https://fortune.com/2026/12/02/founder-put-jensen-huang-nvidia-key-person-risk-investors/"
           },
           {
             "source": "Guardian",
-            "headline": "House leaders question Jensen Huang over affair with alleged Chinese spy",
+            "headline": "Top Republican accuses Jensen Huang of \u2018wilful blindness\u2019 after Nvidia CEO appears before House members",
             "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "Jensen Huang tells lawmakers Nvidia didn\u2019t believe its restricted chips would go to China",
-            "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-01T22:03:00+00:00"
+        "published": "2026-12-02T11:34:16+00:00"
       },
       {
-        "headline": "Ford to end car production in Germany after nearly a century",
-        "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs",
+        "headline": "Ford to end car production in Germany after more than 100 years",
+        "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
         "sources": [
           "BBC",
           "CNBC",
-          "CNBC Finance",
-          "Guardian"
+          "CNBC Finance"
         ],
         "corroborated": true,
         "variants": [
@@ -138,40 +150,35 @@
             "source": "CNBC Finance",
             "headline": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
             "url": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
-          },
-          {
-            "source": "Guardian",
-            "headline": "Ford to end car production in Germany after nearly a century",
-            "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
           }
         ],
         "published": "2026-12-01T15:07:46+00:00"
       },
       {
-        "headline": "China Rejects US Business-Risk Warning",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-02/china-rejects-us-business-risk-warning-video",
+        "headline": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
+        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
         "sources": [
-          "BBC",
-          "Bloomberg"
+          "CNBC",
+          "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "BBC",
-            "headline": "US issues rare warning over risks of doing business in China",
-            "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+            "source": "CNBC",
+            "headline": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
+            "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html"
           },
           {
-            "source": "Bloomberg",
-            "headline": "China Rejects US Business-Risk Warning",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-02/china-rejects-us-business-risk-warning-video"
+            "source": "Guardian",
+            "headline": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europe. Isn\u2019t it time we really hit back? | Simon Tisdall",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/02/russia-escalating-hybrid-warfare-europe-hit-back"
           }
         ],
-        "published": "2026-12-02T00:29:03+00:00"
+        "published": "2026-12-02T11:17:47+00:00"
       },
       {
-        "headline": "The Trump Family\u2019s Crypto Empire Just Took a $650 Million Hit",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit",
+        "headline": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks",
         "sources": [
           "Bloomberg",
           "CNBC"
@@ -180,24 +187,25 @@
         "variants": [
           {
             "source": "Bloomberg",
-            "headline": "The Trump Family\u2019s Crypto Empire Just Took a $650 Million Hit",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-01/the-trump-family-s-crypto-empire-just-took-a-650-million-hit"
+            "headline": "Buffett Taught Generations of Fund Managers How to Invest in Stocks",
+            "url": "https://www.bloomberg.com/news/newsletters/2026-12-02/buffett-taught-generations-of-fund-managers-how-to-invest-in-stocks"
           },
           {
             "source": "CNBC",
-            "headline": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-            "url": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html"
+            "headline": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+            "url": "https://www.cnbc.com/2026/12/01/trump-account-invest-america-fund.html"
           }
         ],
-        "published": "2026-12-01T23:34:46+00:00"
+        "published": "2026-12-02T11:02:40+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Warren Buffett dies at 96.",
+          "text": "Warren Buffett dies at 96; tributes from Obama and Clinton pour in.",
           "topic_ids": [
-            0
+            0,
+            4
           ],
           "sources": [
             "BBC",
@@ -206,57 +214,45 @@
             "Fortune",
             "Guardian",
             "MarketWatch",
-            "NPR",
-            "Seeking Alpha"
+            "NPR"
           ]
         },
         {
-          "text": "Jensen Huang tells Congress Nvidia didn't believe its restricted chips would reach China, or that Alice Huang spied.",
+          "text": "Lawmakers say Nvidia's Jensen Huang admitted chips were diverted to China; Republicans allege 'wilful blindness'.",
           "topic_ids": [
             1
           ],
           "sources": [
             "BBC",
             "CNBC",
-            "Guardian",
-            "MarketWatch"
+            "Fortune",
+            "Guardian"
           ]
         },
         {
-          "text": "Ford ends vehicle production in Germany, taking up to $2.2 billion in charges.",
+          "text": "Ford ends vehicle production in Germany after more than 100 years, taking up to $2.2 billion in charges.",
           "topic_ids": [
             2
           ],
           "sources": [
             "BBC",
             "CNBC",
-            "CNBC Finance",
-            "Guardian"
+            "CNBC Finance"
           ]
         },
         {
-          "text": "US issues rare warning on risks of doing business in China; Beijing rejects it.",
+          "text": "Rubio warns the Ukraine war is 'metastasizing' across Europe as Russia's neighbors tighten borders.",
           "topic_ids": [
             3
           ],
           "sources": [
-            "BBC",
-            "Bloomberg"
-          ]
-        },
-        {
-          "text": "Trump family's crypto holdings take a $650 million hit as the Trump token crashes.",
-          "topic_ids": [
-            4
-          ],
-          "sources": [
-            "Bloomberg",
-            "CNBC"
+            "CNBC",
+            "Guardian"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-02T01:23:20+00:00"
+      "written_at": "2026-12-02T11:40:33+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1192,9 +1188,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           5.072
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          5.058
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1207,16 +1207,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 5.072,
-      "change": 0.018,
-      "change_pct": 0.3562,
+      "value": 5.058,
+      "change": 0.004,
+      "change_pct": 0.0791,
       "prev_close": 5.054,
       "day_open": 5.066,
       "day_high": 5.076,
-      "day_low": 5.062,
+      "day_low": 5.052,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-01T20:20:34.000-0500",
+      "as_of": "2026-12-02T06:40:10.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2142,9 +2142,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           4.854
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          4.845
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2157,16 +2161,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.854,
-      "change": 0.021,
-      "change_pct": -0.043,
+      "value": 4.845,
+      "change": 0.012,
+      "change_pct": -0.0273,
       "prev_close": 4.833,
       "day_open": 4.847,
       "day_high": 4.858,
-      "day_low": 4.841,
+      "day_low": 4.831,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-01T20:20:58.000-0500",
+      "as_of": "2026-12-02T06:36:44.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3096,9 +3100,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           5.424
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          5.412
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3111,16 +3119,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.424,
-      "change": 0.01,
-      "change_pct": -0.1445,
+      "value": 5.412,
+      "change": -0.002,
+      "change_pct": 0.0352,
       "prev_close": 5.414,
       "day_open": 5.42,
       "day_high": 5.43,
-      "day_low": 5.416,
+      "day_low": 5.404,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-01T20:21:22.000-0500",
+      "as_of": "2026-12-02T06:40:10.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3160,12 +3168,12 @@
           1.0555147783251275
         ]
       ],
-      "value": 1.1585147783251273,
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "value": 1.144514778325127,
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "as_of": "2026-10-01",
       "prev_close": 1.0524690223967266,
-      "change": 0.10604575592840071,
-      "change_pct": 10.075902822005048,
+      "change": 0.09204575592840047,
+      "change_pct": 8.745697400080243,
       "stale": false
     },
     {
@@ -4053,9 +4061,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           7404.2
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          7404.2
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4071,13 +4083,13 @@
       "value": 7404.2,
       "change": 59.47,
       "change_pct": 0.81,
-      "prev_close": 7344.73,
+      "prev_close": 7404.2,
       "day_open": 7368.47,
       "day_high": 7417.36,
       "day_low": 7350.23,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-01T16:50:35.000-0500",
+      "as_of": "2026-12-01",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -4975,9 +4987,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           24800.047
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          24800.047
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4993,13 +5009,13 @@
       "value": 24800.047,
       "change": 320.839,
       "change_pct": 1.31,
-      "prev_close": 24479.208,
+      "prev_close": 24800.047,
       "day_open": 24566.443,
       "day_high": 24841.784,
       "day_low": 24491.307,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-01T17:15:59.000-0500",
+      "as_of": "2026-12-01",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -5913,9 +5929,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           19.26
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          19.61
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:01+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5928,16 +5948,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 19.26,
-      "change": -2.7,
-      "change_pct": -12.3,
-      "prev_close": 21.96,
-      "day_open": 21.37,
-      "day_high": 21.41,
-      "day_low": 19.1,
+      "value": 19.61,
+      "change": 0.35,
+      "change_pct": 1.82,
+      "prev_close": 19.26,
+      "day_open": 19.86,
+      "day_high": 19.93,
+      "day_low": 19.61,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-01T16:15:01.000-0500",
+      "as_of": "2026-12-02T06:40:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -6927,9 +6947,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           1.0854
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          1.0867
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6942,16 +6966,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0854,
-      "change": -0.0002,
-      "change_pct": -0.0184,
+      "value": 1.0867,
+      "change": 0.0011,
+      "change_pct": 0.1013,
       "prev_close": 1.0856,
       "day_open": 1.086,
-      "day_high": 1.0862,
-      "day_low": 1.0854,
+      "day_high": 1.0873,
+      "day_low": 1.0852,
       "year_high": 1.21,
       "year_low": 1.09,
-      "as_of": "2026-12-01T20:22:00.000-0500",
+      "as_of": "2026-12-02T06:40:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -7925,9 +7949,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           0.8472
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          0.8488
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7940,16 +7968,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8472,
-      "change": 0.0003,
-      "change_pct": 0.0354,
+      "value": 0.8488,
+      "change": 0.0019,
+      "change_pct": 0.2243,
       "prev_close": 0.8469,
       "day_open": 0.847,
-      "day_high": 0.8475,
-      "day_low": 0.8464,
+      "day_high": 0.8495,
+      "day_low": 0.8446,
       "year_high": 0.85,
       "year_low": 0.76,
-      "as_of": "2026-12-01T20:22:00.000-0500",
+      "as_of": "2026-12-02T06:40:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -8919,11 +8947,17 @@
         [
           "2026-12-02T01:23:07+00:00",
           3600.4
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          3645.4
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
+        "change": "change",
+        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -8932,18 +8966,18 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3600.4,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "prev_close": 3600.4,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "value": 3645.4,
+      "change": 30.7,
+      "change_pct": 0.85,
+      "prev_close": 3614.7,
+      "day_open": 3619.5,
+      "day_high": 3645.4,
+      "day_low": 3583.5,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-01T19:41:56.000-0500",
+      "as_of": "2026-12-02T06:24:55.000-0500",
       "market_status": "REG_MKT",
-      "instrument_name": "Gold COMEX (Dec'26)",
+      "instrument_name": "Gold COMEX (Jan'27)",
       "stale": false
     },
     {
@@ -9911,9 +9945,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           86.62
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          87.5
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9926,16 +9964,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 86.62,
-      "change": 0.21,
-      "change_pct": 0.24,
+      "value": 87.5,
+      "change": 1.09,
+      "change_pct": 1.26,
       "prev_close": 86.41,
       "day_open": 86.35,
-      "day_high": 86.75,
+      "day_high": 87.96,
       "day_low": 86.03,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-01T20:12:46.000-0500",
+      "as_of": "2026-12-02T06:30:11.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -10765,9 +10803,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           156.67
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          156.42
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10780,17 +10822,17 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 156.67,
-      "change": 4.12,
-      "change_pct": 2.7,
-      "prev_close": 152.55,
-      "day_open": 157.04,
-      "day_high": 159.98,
-      "day_low": 155.57,
+      "value": 156.42,
+      "change": 3.87,
+      "change_pct": 2.54,
+      "prev_close": 156.42,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-01T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-01",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -11623,9 +11665,13 @@
         [
           "2026-12-02T01:23:07+00:00",
           467.13
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          467.13
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11641,14 +11687,14 @@
       "value": 467.13,
       "change": 17.91,
       "change_pct": 3.99,
-      "prev_close": 449.22,
-      "day_open": 458.93,
-      "day_high": 469.38,
-      "day_low": 454.01,
+      "prev_close": 467.13,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-01T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-01",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -12481,14 +12527,18 @@
         [
           "2026-12-02T01:23:07+00:00",
           63.08986791280624
+        ],
+        [
+          "2026-12-02T11:40:18+00:00",
+          63.08986791280624
         ]
       ],
       "value": 63.08986791280624,
-      "fetched_at": "2026-12-02T01:23:01+00:00",
-      "as_of": "2026-12-01T16:15:00.000-0500",
-      "prev_close": 61.16222107551946,
-      "change": 1.9276468372867797,
-      "change_pct": 3.1516952840980648,
+      "fetched_at": "2026-12-02T11:40:16+00:00",
+      "as_of": "2026-12-01",
+      "prev_close": 63.08986791280624,
+      "change": 0.0,
+      "change_pct": 0.0,
       "stale": false
     },
     {
@@ -12654,7 +12704,7 @@
           3.6
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:02+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -12836,7 +12886,7 @@
           0.96
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:03+00:00",
+      "fetched_at": "2026-12-02T11:40:16+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "783"
@@ -12926,7 +12976,7 @@
           302.969
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:03+00:00",
+      "fetched_at": "2026-12-02T11:40:17+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13014,7 +13064,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:05+00:00",
+      "fetched_at": "2026-12-02T11:40:18+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13090,7 +13140,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:06+00:00",
+      "fetched_at": "2026-12-02T11:40:18+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13139,7 +13189,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-02T01:23:05+00:00",
+      "fetched_at": "2026-12-02T11:40:18+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -13309,7 +13359,7 @@
           3.913485221674873
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:07+00:00",
+      "fetched_at": "2026-12-02T11:40:18+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -13492,7 +13542,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-02T01:23:07+00:00",
+      "fetched_at": "2026-12-02T11:40:18+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
