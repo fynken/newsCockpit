@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T20:39:25+00:00",
+  "generated_at": "2026-12-04T14:24:53+00:00",
   "briefing": {
-    "captured_at": "2026-12-03T20:39:27+00:00",
+    "captured_at": "2026-12-04T14:24:55+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -17,12 +17,11 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-        "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+        "headline": "The six biggest moments from Jensen Huang\u2019s grilling in Congress",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments",
         "sources": [
           "BBC",
           "CNBC",
-          "Fortune",
           "Guardian",
           "MarketWatch"
         ],
@@ -30,216 +29,196 @@
         "variants": [
           {
             "source": "BBC",
-            "headline": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-            "url": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "BBC",
-            "headline": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
-            "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+            "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+            "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
           },
           {
             "source": "CNBC",
-            "headline": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-            "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
+            "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+            "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
           },
           {
-            "source": "Fortune",
-            "headline": "\u2018You don\u2019t make Uncrustables\u2019: Jensen Huang accused of treating ultra-sensitive chips with less care than a PB&J",
-            "url": "https://fortune.com/2026/12/03/uncrustables-jensen-huang-hearing-testimony-bernie-moreno-weaponized-technology/"
+            "source": "CNBC",
+            "headline": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
+            "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+          },
+          {
+            "source": "CNBC",
+            "headline": "\u2018You sold out your country\u2019: Six takeaways from the Nvidia CEO\u2019s Senate hearing",
+            "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
           },
           {
             "source": "Guardian",
-            "headline": "Bipartisan fury as senators grill Jensen Huang over affair with alleged Chinese spy and Nvidia chip smuggling \u2013 live",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates"
+            "headline": "Jensen Huang accused of having \u2018sold out\u2019 US during tense Senate hearing",
+            "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"
+          },
+          {
+            "source": "Guardian",
+            "headline": "The six biggest moments from Jensen Huang\u2019s grilling in Congress",
+            "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-congress-biggest-moments"
           },
           {
             "source": "MarketWatch",
-            "headline": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
-            "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "They lined up at 3:45 a.m. for the Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
-            "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories"
+            "headline": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+            "url": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-03T20:23:45+00:00"
+        "published": "2026-12-04T13:39:52+00:00"
       },
       {
-        "headline": "Warren Buffett mourned as far more than a great investor",
-        "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+        "headline": "US unexpectedly sheds 6,000 jobs in November",
+        "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
         "sources": [
+          "BBC",
           "CNBC",
-          "Fortune",
+          "Guardian"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "BBC",
+            "headline": "US unexpectedly sheds 6,000 jobs in November",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
+            "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+          },
+          {
+            "source": "Guardian",
+            "headline": "UK\u2019s FTSE 100 share index hits record high; US economy sheds jobs in November \u2013 business live",
+            "url": "https://www.theguardian.com/business/live/2026/dec/04/stocks-ai-bitcoin-crypto-encryption-fears-us-jobs-ftse-100-latest-news-updates"
+          }
+        ],
+        "published": "2026-12-04T14:22:36+00:00"
+      },
+      {
+        "headline": "How Warren Buffett Forced a Rethink Within Japan\u2019s Trading Houses",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-warren-buffett-forced-a-rethink-within-japan-s-trading-houses",
+        "sources": [
+          "Bloomberg",
+          "Guardian",
           "MarketWatch"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "CNBC",
-            "headline": "Warren Buffett mourned as far more than a great investor",
-            "url": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html"
+            "source": "Bloomberg",
+            "headline": "How Warren Buffett Forced a Rethink Within Japan\u2019s Trading Houses",
+            "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/how-warren-buffett-forced-a-rethink-within-japan-s-trading-houses"
           },
           {
-            "source": "CNBC",
-            "headline": "What will happen to Warren Buffett\u2019s $158 billion fortune?",
-            "url": "https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html"
-          },
-          {
-            "source": "Fortune",
-            "headline": "Warren Buffett, the king of value investing, died the year value beat growth by the most since 2000",
-            "url": "https://fortune.com/2026/12/03/warren-buffett-king-of-value-investing-died-the-year-value-beat-growth-by-the-most-since-2000/"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "How Warren Buffett\u2019s stock-selection strategy can live forever",
-            "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories"
+            "source": "Guardian",
+            "headline": "What separated Warren Buffett from today\u2019s billionaires? He had a sense of shame | Moira Donegan",
+            "url": "https://www.theguardian.com/commentisfree/2026/dec/04/warren-buffett-abortion-taxes"
           },
           {
             "source": "MarketWatch",
             "headline": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
             "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "How to invest your retirement account like Warren Buffett",
-            "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-03T20:36:00+00:00"
+        "published": "2026-12-04T12:15:00+00:00"
       },
       {
-        "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-        "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-        "sources": [
-          "BBC",
-          "NPR"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "BBC",
-            "headline": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
-            "url": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "NPR",
-            "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-            "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-          }
-        ],
-        "published": "2026-12-03T19:17:02+00:00"
-      },
-      {
-        "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-        "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+        "headline": "Trump seems more than willing to hand control to the Huang gang",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
         "sources": [
           "CNBC",
-          "CNBC Finance"
+          "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "CNBC",
-            "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-            "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+            "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+            "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
           },
           {
-            "source": "CNBC Finance",
-            "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-            "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html"
+            "source": "Guardian",
+            "headline": "Jensen Huang Senate hearing exposes Republicans\u2019 growing rift with Trump",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/jensen-huang-hearing-republicans-trump"
+          },
+          {
+            "source": "Guardian",
+            "headline": "Trump seems more than willing to hand control to the Huang gang",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power"
           }
         ],
-        "published": "2026-12-03T17:12:30+00:00"
+        "published": "2026-12-04T14:13:32+00:00"
       },
       {
-        "headline": "Victoria\u2019s Secret to wind down operations of Adore Me brand",
-        "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+        "headline": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+        "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
         "sources": [
           "CNBC",
-          "CNBC Finance"
+          "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "CNBC",
-            "headline": "Victoria\u2019s Secret to wind down operations of Adore Me brand",
-            "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html"
+            "headline": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+            "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
           },
           {
-            "source": "CNBC Finance",
-            "headline": "Victoria\u2019s Secret to wind down operations of Adore Me brand",
-            "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html"
+            "source": "Guardian",
+            "headline": "World\u2019s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
+            "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd"
           }
         ],
-        "published": "2026-12-03T16:03:07+00:00"
+        "published": "2026-12-04T13:57:27+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Senators grill Jensen Huang over an alleged Chinese spy and Nvidia chip smuggling at a public hearing.",
-          "topic_ids": [
-            0,
-            2
-          ],
-          "sources": [
-            "BBC",
-            "CNBC",
-            "Fortune",
-            "Guardian",
-            "MarketWatch",
-            "NPR"
-          ]
-        },
-        {
-          "text": "Nvidia lawyer Teter testified the suspected spy asked Huang for a job; MarketWatch weighs S&P 500 exposure.",
+          "text": "Nvidia's Huang told a Senate hearing AI chips were smuggled into China; senators said he 'sold out' the US.",
           "topic_ids": [
             0
           ],
           "sources": [
             "BBC",
             "CNBC",
-            "Fortune",
             "Guardian",
             "MarketWatch"
           ]
         },
         {
-          "text": "Warren Buffett is mourned, with questions over his $158 billion fortune and his stock-picking legacy.",
-          "topic_ids": [
-            1
-          ],
-          "sources": [
-            "CNBC",
-            "Fortune",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "Toyota expects record US RAV4 sales in 2027 after a tough transition year.",
+          "text": "Trump says he saw nothing criminal in Huang's testimony and wants Congress to end the hearings.",
           "topic_ids": [
             3
           ],
           "sources": [
             "CNBC",
-            "CNBC Finance"
+            "Guardian"
           ]
         },
         {
-          "text": "Victoria's Secret winds down its Adore Me brand.",
+          "text": "US payrolls fell 6,000 in November, clouding the Fed picture; the FTSE 100 hit a record high.",
+          "topic_ids": [
+            1
+          ],
+          "sources": [
+            "BBC",
+            "CNBC",
+            "Guardian"
+          ]
+        },
+        {
+          "text": "OECD warns an AI sell-off could hamper global growth, with buffers wearing thin.",
           "topic_ids": [
             4
           ],
           "sources": [
             "CNBC",
-            "CNBC Finance"
+            "Guardian"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-03T20:39:38+00:00"
+      "written_at": "2026-12-04T14:25:05+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1195,9 +1174,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           5.08
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          5.04
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:17+00:00",
+      "fetched_at": "2026-12-04T14:24:49+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1210,16 +1193,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 5.08,
-      "change": 0.004,
-      "change_pct": 0.0788,
+      "value": 5.04,
+      "change": -0.036,
+      "change_pct": -0.7092,
       "prev_close": 5.076,
-      "day_open": 5.048,
-      "day_high": 5.097,
+      "day_open": 5.097,
+      "day_high": 5.109,
       "day_low": 5.008,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-03T15:39:05.000-0500",
+      "as_of": "2026-12-04T09:24:39.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2165,9 +2148,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           4.864
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          4.821
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:17+00:00",
+      "fetched_at": "2026-12-04T14:24:49+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2180,16 +2167,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.864,
-      "change": -0.002,
-      "change_pct": 0.0039,
-      "prev_close": 4.866,
-      "day_open": 4.848,
-      "day_high": 4.879,
-      "day_low": 4.789,
+      "value": 4.821,
+      "change": -0.041,
+      "change_pct": 0.082,
+      "prev_close": 4.862,
+      "day_open": 4.88,
+      "day_high": 4.894,
+      "day_low": 4.775,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-03T15:35:40.000-0500",
+      "as_of": "2026-12-04T09:24:40.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3139,9 +3126,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           5.419
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          5.388
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:49+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3154,16 +3145,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.419,
-      "change": -0.006,
-      "change_pct": 0.082,
-      "prev_close": 5.425,
-      "day_open": 5.395,
-      "day_high": 5.444,
-      "day_low": 5.368,
+      "value": 5.388,
+      "change": -0.03,
+      "change_pct": 0.4414,
+      "prev_close": 5.418,
+      "day_open": 5.435,
+      "day_high": 5.445,
+      "day_low": 5.379,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-03T15:39:15.000-0500",
+      "as_of": "2026-12-04T09:24:39.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3203,12 +3194,12 @@
           1.0555147783251275
         ]
       ],
-      "value": 1.1665147783251273,
-      "fetched_at": "2026-12-03T20:39:17+00:00",
+      "value": 1.1265147783251273,
+      "fetched_at": "2026-12-04T14:24:49+00:00",
       "as_of": "2026-10-01",
       "prev_close": 1.074469022396726,
-      "change": 0.09204575592840136,
-      "change_pct": 8.566627237245312,
+      "change": 0.05204575592840133,
+      "change_pct": 4.843858207499303,
       "stale": false
     },
     {
@@ -4116,9 +4107,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           7401.7
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          7405.98
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:49+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4131,16 +4126,16 @@
         "year_low": "yrloprice",
         "_symbol": ".SPX"
       },
-      "value": 7401.7,
-      "change": 0.44,
-      "change_pct": 0.01,
-      "prev_close": 7401.26,
+      "value": 7405.98,
+      "change": 4.72,
+      "change_pct": 0.06,
+      "prev_close": 7405.98,
       "day_open": 7356.76,
       "day_high": 7421.78,
       "day_low": 7345.47,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-03T15:39:13.000-0500",
+      "as_of": "2026-12-03",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5058,9 +5053,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           24766.121
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          24773.019
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5073,16 +5072,16 @@
         "year_low": "yrloprice",
         "_symbol": ".IXIC"
       },
-      "value": 24766.121,
-      "change": 77.109,
-      "change_pct": 0.31,
-      "prev_close": 24689.012,
+      "value": 24773.019,
+      "change": 84.007,
+      "change_pct": 0.34,
+      "prev_close": 24773.019,
       "day_open": 24566.87,
       "day_high": 24865.426,
       "day_low": 24506.614,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-03T15:39:14.000-0500",
+      "as_of": "2026-12-03",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6016,9 +6015,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           18.68
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          19.89
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6031,16 +6034,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 18.68,
-      "change": 0.3,
-      "change_pct": 1.63,
-      "prev_close": 18.38,
-      "day_open": 18.61,
-      "day_high": 21.87,
-      "day_low": 18.06,
+      "value": 19.89,
+      "change": 1.43,
+      "change_pct": 7.75,
+      "prev_close": 18.46,
+      "day_open": 21.49,
+      "day_high": 21.53,
+      "day_low": 18.98,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-03T15:39:01.000-0500",
+      "as_of": "2026-12-04T09:24:31.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7050,9 +7053,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           1.0812
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          1.0821
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7065,16 +7072,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0812,
-      "change": -0.0025,
-      "change_pct": -0.2307,
-      "prev_close": 1.0837,
-      "day_open": 1.0836,
-      "day_high": 1.0844,
-      "day_low": 1.0808,
+      "value": 1.0821,
+      "change": 0.0004,
+      "change_pct": 0.037,
+      "prev_close": 1.0817,
+      "day_open": 1.0812,
+      "day_high": 1.0859,
+      "day_low": 1.0791,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-03T15:39:00.000-0500",
+      "as_of": "2026-12-04T09:24:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8068,9 +8075,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           0.8523
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          0.8516
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8083,16 +8094,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8523,
-      "change": 0.0033,
-      "change_pct": 0.3887,
-      "prev_close": 0.849,
-      "day_open": 0.8487,
-      "day_high": 0.8526,
-      "day_low": 0.8473,
+      "value": 0.8516,
+      "change": -0.0005,
+      "change_pct": -0.0587,
+      "prev_close": 0.8521,
+      "day_open": 0.8522,
+      "day_high": 0.8544,
+      "day_low": 0.8493,
       "year_high": 0.85,
       "year_low": 0.76,
-      "as_of": "2026-12-03T15:39:00.000-0500",
+      "as_of": "2026-12-04T09:24:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9082,9 +9093,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           3774.0
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          3750.5
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:18+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9097,16 +9112,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3774.0,
-      "change": 94.5,
-      "change_pct": 2.57,
-      "prev_close": 3679.5,
-      "day_open": 3687.1,
-      "day_high": 3803.6,
-      "day_low": 3662.9,
+      "value": 3750.5,
+      "change": -20.4,
+      "change_pct": -0.54,
+      "prev_close": 3770.9,
+      "day_open": 3759.1,
+      "day_high": 3778.7,
+      "day_low": 3653.6,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-03T15:29:10.000-0500",
+      "as_of": "2026-12-04T09:14:43.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10096,9 +10111,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           84.24
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          82.34
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:19+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10111,16 +10130,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 84.24,
-      "change": -2.75,
-      "change_pct": -3.16,
-      "prev_close": 86.99,
-      "day_open": 87.44,
-      "day_high": 87.54,
-      "day_low": 84.14,
+      "value": 82.34,
+      "change": -2.02,
+      "change_pct": -2.39,
+      "prev_close": 84.36,
+      "day_open": 84.39,
+      "day_high": 84.58,
+      "day_low": 82.02,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-03T15:29:07.000-0500",
+      "as_of": "2026-12-04T09:14:40.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -10970,9 +10989,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           149.61
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          150.57
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:19+00:00",
+      "fetched_at": "2026-12-04T14:24:50+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10985,17 +11008,17 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 149.61,
-      "change": -2.11,
-      "change_pct": -1.39,
-      "prev_close": 151.72,
-      "day_open": 146.17,
-      "day_high": 152.33,
-      "day_low": 146.1,
+      "value": 150.57,
+      "change": -1.15,
+      "change_pct": -0.76,
+      "prev_close": 150.57,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-03T15:39:15.654-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-03",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -11848,9 +11871,13 @@
         [
           "2026-12-03T20:39:25+00:00",
           467.48
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          469.17
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:19+00:00",
+      "fetched_at": "2026-12-04T14:24:51+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11863,17 +11890,17 @@
         "year_low": "yrloprice",
         "_symbol": "SMH"
       },
-      "value": 467.48,
-      "change": 12.06,
-      "change_pct": 2.65,
-      "prev_close": 455.42,
-      "day_open": 455.0,
-      "day_high": 473.93,
-      "day_low": 454.44,
+      "value": 469.17,
+      "change": 13.75,
+      "change_pct": 3.02,
+      "prev_close": 469.17,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-03T15:39:09.219-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-03",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -12726,14 +12753,18 @@
         [
           "2026-12-03T20:39:25+00:00",
           63.15846359620088
+        ],
+        [
+          "2026-12-04T14:24:53+00:00",
+          63.350157575364776
         ]
       ],
-      "value": 63.15846359620088,
-      "fetched_at": "2026-12-03T20:39:18+00:00",
-      "as_of": "2026-12-03T15:39:09.219-0500",
-      "prev_close": 61.532766042538704,
-      "change": 1.625697553662178,
-      "change_pct": 2.642003046861739,
+      "value": 63.350157575364776,
+      "fetched_at": "2026-12-04T14:24:49+00:00",
+      "as_of": "2026-12-03",
+      "prev_close": 63.350157575364776,
+      "change": 0.0,
+      "change_pct": 0.0,
       "stale": false
     },
     {
@@ -12899,7 +12930,7 @@
           3.48
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:19+00:00",
+      "fetched_at": "2026-12-04T14:24:51+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "786"
@@ -13081,7 +13112,7 @@
           0.94
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:19+00:00",
+      "fetched_at": "2026-12-04T14:24:51+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "785"
@@ -13171,7 +13202,7 @@
           302.969
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:20+00:00",
+      "fetched_at": "2026-12-04T14:24:51+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13259,7 +13290,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:23+00:00",
+      "fetched_at": "2026-12-04T14:24:52+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13335,7 +13366,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:24+00:00",
+      "fetched_at": "2026-12-04T14:24:53+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13384,7 +13415,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-03T20:39:23+00:00",
+      "fetched_at": "2026-12-04T14:24:52+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -13554,7 +13585,7 @@
           3.913485221674873
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:24+00:00",
+      "fetched_at": "2026-12-04T14:24:53+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -13737,7 +13768,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-03T20:39:25+00:00",
+      "fetched_at": "2026-12-04T14:24:53+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
