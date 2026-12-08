@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T17:45:12+00:00",
+  "generated_at": "2026-12-08T23:59:14+00:00",
   "briefing": {
-    "captured_at": "2026-12-08T17:45:14+00:00",
+    "captured_at": "2026-12-08T23:59:16+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -16,67 +16,19 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
-        "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang",
-        "sources": [
-          "Bloomberg",
-          "CNBC",
-          "Guardian"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "Bloomberg",
-            "headline": "Nvidia\u2019s Top Lawyer Contradicts Jensen Huang Testimony on Capitol Hill",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-surveillance-12-8-2026-video"
-          },
-          {
-            "source": "CNBC",
-            "headline": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-            "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
-          },
-          {
-            "source": "Guardian",
-            "headline": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
-            "url": "https://www.theguardian.com/technology/2026/dec/08/nvidia-board-investor-lawsuit-jensen-huang"
-          }
-        ],
-        "published": "2026-12-08T16:25:55+00:00"
-      },
-      {
-        "headline": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
-        "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
-        "sources": [
-          "Guardian",
-          "Seeking Alpha"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "Guardian",
-            "headline": "New York Times sues Elon Musk\u2019s AI company for copyright infringement",
-            "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
-          },
-          {
-            "source": "Seeking Alpha",
-            "headline": "Letterboxd acquisition gives New York Times access to new and younger audience -- analysts",
-            "url": "https://seekingalpha.com/news/4680432-letterboxd-acquisition-gives-new-york-times-access-to-new-and-younger-audience---analysts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-          }
-        ],
-        "published": "2026-12-08T17:36:37+00:00"
-      },
-      {
         "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
         "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
         "sources": [
           "BBC",
-          "CNBC"
+          "CNBC",
+          "Guardian",
+          "MarketWatch"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "BBC",
-            "headline": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+            "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
             "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -88,111 +40,168 @@
             "source": "CNBC",
             "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
             "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
-          }
-        ],
-        "published": "2026-12-08T17:25:56+00:00"
-      },
-      {
-        "headline": "Charter\u2019s stock is leading S&P 500 gainers, and Comcast\u2019s isn\u2019t far behind. Here\u2019s why.",
-        "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
-        "sources": [
-          "CNBC",
-          "MarketWatch"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-            "url": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "Charter\u2019s stock is leading S&P 500 gainers, and Comcast\u2019s isn\u2019t far behind. Here\u2019s why.",
-            "url": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories"
-          }
-        ],
-        "published": "2026-12-08T17:19:00+00:00"
-      },
-      {
-        "headline": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control\u2019",
-        "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-        "sources": [
-          "CNBC",
-          "Guardian"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-            "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
           },
           {
             "source": "Guardian",
-            "headline": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control\u2019",
-            "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+            "headline": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+            "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+          },
+          {
+            "source": "MarketWatch",
+            "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+            "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-08T17:13:26+00:00"
+        "published": "2026-12-08T22:38:45+00:00"
+      },
+      {
+        "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+        "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+        "sources": [
+          "CNBC",
+          "CNBC Finance"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+            "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+          },
+          {
+            "source": "CNBC Finance",
+            "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+            "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html"
+          }
+        ],
+        "published": "2026-12-08T23:58:53+00:00"
+      },
+      {
+        "headline": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
+        "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+        "sources": [
+          "CNBC",
+          "Seeking Alpha"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+            "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+          },
+          {
+            "source": "Seeking Alpha",
+            "headline": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
+            "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          }
+        ],
+        "published": "2026-12-08T23:24:53+00:00"
+      },
+      {
+        "headline": "Lululemon says it will exit footwear category, reports declining sales",
+        "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+        "sources": [
+          "CNBC",
+          "CNBC Finance"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "Lululemon says it will exit footwear category, reports declining sales",
+            "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+          },
+          {
+            "source": "CNBC Finance",
+            "headline": "Lululemon says it will exit footwear category, reports declining sales",
+            "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html"
+          }
+        ],
+        "published": "2026-12-08T23:19:51+00:00"
+      },
+      {
+        "headline": "The merger between Tesla and SpaceX has been called off",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+        "sources": [
+          "MarketWatch",
+          "NPR"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "MarketWatch",
+            "headline": "Tesla\u2019s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+            "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
+          },
+          {
+            "source": "NPR",
+            "headline": "The merger between Tesla and SpaceX has been called off",
+            "url": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off"
+          }
+        ],
+        "published": "2026-12-08T23:15:00+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Nvidia lawyer Tim Teter contradicts Jensen Huang's testimony on blocking Megaspeed sales.",
+          "text": "DOJ charges three, including a Chinese CEO linked to Megaspeed, with diverting Nvidia chips to China.",
           "topic_ids": [
             0
           ],
           "sources": [
-            "Bloomberg",
-            "CNBC",
-            "Guardian"
-          ]
-        },
-        {
-          "text": "Executive tied to Megaspeed charged with conspiring to divert Nvidia chips to China.",
-          "topic_ids": [
-            2
-          ],
-          "sources": [
             "BBC",
-            "CNBC"
+            "CNBC",
+            "Guardian",
+            "MarketWatch"
           ]
         },
         {
           "text": "Nvidia's top lawyer tells Congress the company made a 'non-public' agreement with China.",
           "topic_ids": [
-            2
+            0
           ],
           "sources": [
             "BBC",
-            "CNBC"
+            "CNBC",
+            "Guardian",
+            "MarketWatch"
           ]
         },
         {
-          "text": "Microsoft president says AI is 'slipping beyond our control,' urges safety regulation.",
+          "text": "Samsung buys Modexus Solutions for $14.5 billion in all cash, pushing into AI cooling.",
+          "topic_ids": [
+            2
+          ],
+          "sources": [
+            "CNBC",
+            "Seeking Alpha"
+          ]
+        },
+        {
+          "text": "Tesla-SpaceX merger is off; one analyst sees Tesla stock falling another 26%.",
           "topic_ids": [
             4
           ],
           "sources": [
-            "CNBC",
-            "Guardian"
+            "MarketWatch",
+            "NPR"
           ]
         },
         {
-          "text": "S&P 500 tracks an average return year after Nvidia, Tesla and bitcoin turmoil.",
+          "text": "Lululemon exits footwear and reports declining sales.",
           "topic_ids": [
             3
           ],
           "sources": [
             "CNBC",
-            "MarketWatch"
+            "CNBC Finance"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-08T17:45:23+00:00"
+      "written_at": "2026-12-08T23:59:27+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1176,9 +1185,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           4.985
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          5.016
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1191,16 +1204,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.985,
-      "change": -0.019,
-      "change_pct": -0.3797,
+      "value": 5.016,
+      "change": 0.012,
+      "change_pct": 0.2398,
       "prev_close": 5.004,
-      "day_open": 4.985,
-      "day_high": 5.022,
-      "day_low": 4.965,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-08T12:45:02.000-0500",
+      "as_of": "2026-12-08T18:58:38.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2174,13 +2187,15 @@
         [
           "2026-12-08T17:45:12+00:00",
           4.807
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          4.824
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "field_map": {
         "value": "last",
-        "change": "change",
-        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -2189,16 +2204,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.807,
-      "change": 0.011,
-      "change_pct": -0.0234,
-      "prev_close": 4.796,
-      "day_open": 4.786,
-      "day_high": 4.819,
-      "day_low": 4.777,
+      "value": 4.824,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 4.824,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-08T12:42:38.000-0500",
+      "as_of": "2026-12-08T18:56:12.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3176,9 +3191,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           5.345
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          5.384
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3191,16 +3210,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.345,
-      "change": -0.022,
-      "change_pct": 0.3281,
+      "value": 5.384,
+      "change": 0.017,
+      "change_pct": -0.25,
       "prev_close": 5.367,
-      "day_open": 5.348,
-      "day_high": 5.377,
-      "day_low": 5.329,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-08T12:45:02.000-0500",
+      "as_of": "2026-12-08T18:57:34.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3240,12 +3259,12 @@
           1.0555147783251275
         ]
       ],
-      "value": 1.0715147783251275,
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "value": 1.1025147783251272,
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "as_of": "2026-10-01",
       "prev_close": 1.0024690223967259,
-      "change": 0.06904575592840168,
-      "change_pct": 6.887570028181569,
+      "change": 0.10004575592840137,
+      "change_pct": 9.979934910029407,
       "stale": false
     },
     {
@@ -4181,9 +4200,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           7238.73
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          7257.08
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4196,16 +4219,16 @@
         "year_low": "yrloprice",
         "_symbol": ".SPX"
       },
-      "value": 7238.73,
-      "change": 16.19,
-      "change_pct": 0.22,
+      "value": 7257.08,
+      "change": 34.54,
+      "change_pct": 0.48,
       "prev_close": 7222.54,
       "day_open": 7235.29,
       "day_high": 7270.1,
       "day_low": 7204.89,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-08T12:45:04.000-0500",
+      "as_of": "2026-12-08T16:27:48.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5151,9 +5174,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           23988.506
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          24026.105
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:09+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5166,16 +5193,16 @@
         "year_low": "yrloprice",
         "_symbol": ".IXIC"
       },
-      "value": 23988.506,
-      "change": 162.47,
-      "change_pct": 0.68,
+      "value": 24026.105,
+      "change": 200.069,
+      "change_pct": 0.84,
       "prev_close": 23826.036,
       "day_open": 23899.272,
       "day_high": 24086.846,
       "day_low": 23804.6,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-08T12:45:02.000-0500",
+      "as_of": "2026-12-08T17:15:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6133,9 +6160,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           22.14
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          21.83
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6148,16 +6179,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 22.14,
-      "change": -1.12,
-      "change_pct": -4.82,
+      "value": 21.83,
+      "change": -1.43,
+      "change_pct": -6.15,
       "prev_close": 23.26,
       "day_open": 22.39,
       "day_high": 23.66,
-      "day_low": 21.76,
+      "day_low": 21.4,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-08T12:45:01.000-0500",
+      "as_of": "2026-12-08T16:15:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7195,9 +7226,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           1.0866
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          1.0861
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:08+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7210,16 +7245,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0866,
-      "change": -0.0005,
-      "change_pct": -0.046,
-      "prev_close": 1.0871,
-      "day_open": 1.0865,
-      "day_high": 1.0908,
-      "day_low": 1.0837,
+      "value": 1.0861,
+      "change": -0.0002,
+      "change_pct": -0.0184,
+      "prev_close": 1.0863,
+      "day_open": 1.0863,
+      "day_high": 1.0866,
+      "day_low": 1.0862,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-08T12:44:00.000-0500",
+      "as_of": "2026-12-08T18:58:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8241,9 +8276,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           0.8555
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          0.8557
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8256,16 +8295,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8555,
-      "change": 0.003,
-      "change_pct": 0.3519,
-      "prev_close": 0.8525,
-      "day_open": 0.8521,
-      "day_high": 0.8563,
-      "day_low": 0.8518,
+      "value": 0.8557,
+      "change": -0.0001,
+      "change_pct": -0.0117,
+      "prev_close": 0.8558,
+      "day_open": 0.8562,
+      "day_high": 0.8562,
+      "day_low": 0.8557,
       "year_high": 0.86,
       "year_low": 0.76,
-      "as_of": "2026-12-08T12:44:00.000-0500",
+      "as_of": "2026-12-08T18:59:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9283,9 +9322,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           3799.7
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          3778.1
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9298,16 +9341,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3799.7,
-      "change": 14.9,
-      "change_pct": 0.39,
-      "prev_close": 3784.8,
-      "day_open": 3805.2,
-      "day_high": 3826.3,
-      "day_low": 3781.5,
+      "value": 3778.1,
+      "change": -19.0,
+      "change_pct": -0.5,
+      "prev_close": 3797.1,
+      "day_open": 3784.1,
+      "day_high": 3785.9,
+      "day_low": 3774.2,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-08T12:35:05.000-0500",
+      "as_of": "2026-12-08T18:49:06.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10325,9 +10368,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           81.52
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          82.13
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10340,16 +10387,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 81.52,
-      "change": -0.07,
-      "change_pct": -0.09,
-      "prev_close": 81.59,
-      "day_open": 81.32,
-      "day_high": 82.65,
-      "day_low": 80.8,
+      "value": 82.13,
+      "change": -0.16,
+      "change_pct": -0.19,
+      "prev_close": 82.29,
+      "day_open": 82.27,
+      "day_high": 82.28,
+      "day_low": 82.12,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-08T12:34:59.000-0500",
+      "as_of": "2026-12-08T18:48:58.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11219,9 +11266,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           130.76
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          129.86
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11234,17 +11285,17 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 130.76,
-      "change": -0.11,
-      "change_pct": -0.08,
+      "value": 129.86,
+      "change": -1.01,
+      "change_pct": -0.77,
       "prev_close": 130.87,
       "day_open": 130.77,
       "day_high": 132.93,
       "day_low": 128.75,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-08T12:45:05.256-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-08T16:15:00.000-0500",
+      "market_status": "POST_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12117,9 +12168,13 @@
         [
           "2026-12-08T17:45:12+00:00",
           422.65
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          422.91
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12132,17 +12187,17 @@
         "year_low": "yrloprice",
         "_symbol": "SMH"
       },
-      "value": 422.65,
-      "change": -0.67,
-      "change_pct": -0.16,
+      "value": 422.91,
+      "change": -0.41,
+      "change_pct": -0.1,
       "prev_close": 423.32,
       "day_open": 427.3,
       "day_high": 430.85,
       "day_low": 418.72,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-08T12:45:07.150-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-08T16:15:00.000-0500",
+      "market_status": "POST_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13015,14 +13070,18 @@
         [
           "2026-12-08T17:45:12+00:00",
           58.38731379675716
+        ],
+        [
+          "2026-12-08T23:59:14+00:00",
+          58.27550474846633
         ]
       ],
-      "value": 58.38731379675716,
-      "fetched_at": "2026-12-08T17:45:08+00:00",
-      "as_of": "2026-12-08T12:45:04.000-0500",
+      "value": 58.27550474846633,
+      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "as_of": "2026-12-08T16:15:00.000-0500",
       "prev_close": 58.610959579316976,
-      "change": -0.2236457825598137,
-      "change_pct": -0.38157672927562053,
+      "change": -0.33545483085064376,
+      "change_pct": -0.5723414754823795,
       "stale": false
     },
     {
@@ -13188,7 +13247,7 @@
           3.63
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:11+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -13370,7 +13429,7 @@
           0.96
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:11+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "783"
@@ -13460,7 +13519,7 @@
           302.969
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:09+00:00",
+      "fetched_at": "2026-12-08T23:59:11+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13548,7 +13607,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:11+00:00",
+      "fetched_at": "2026-12-08T23:59:12+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13624,7 +13683,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:11+00:00",
+      "fetched_at": "2026-12-08T23:59:13+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13673,7 +13732,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-08T17:45:11+00:00",
+      "fetched_at": "2026-12-08T23:59:12+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -13843,7 +13902,7 @@
           3.913485221674873
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:11+00:00",
+      "fetched_at": "2026-12-08T23:59:13+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14026,7 +14085,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-08T17:45:12+00:00",
+      "fetched_at": "2026-12-08T23:59:14+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
