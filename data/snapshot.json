@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T23:59:14+00:00",
+  "generated_at": "2026-12-09T04:58:14+00:00",
   "briefing": {
-    "captured_at": "2026-12-08T23:59:16+00:00",
+    "captured_at": "2026-12-09T04:58:16+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -52,7 +52,29 @@
             "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-08T22:38:45+00:00"
+        "published": "2026-12-09T03:22:14+00:00"
+      },
+      {
+        "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+        "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+        "sources": [
+          "BBC",
+          "CNBC"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "BBC",
+            "headline": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+            "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+            "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+          }
+        ],
+        "published": "2026-12-09T01:52:49+00:00"
       },
       {
         "headline": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
@@ -75,28 +97,6 @@
           }
         ],
         "published": "2026-12-08T23:58:53+00:00"
-      },
-      {
-        "headline": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
-        "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "sources": [
-          "CNBC",
-          "Seeking Alpha"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-            "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
-          },
-          {
-            "source": "Seeking Alpha",
-            "headline": "Samsung to acquire Modexus Solutions for $14.5B in all-cash deal",
-            "url": "https://seekingalpha.com/news/4680577-samsung-to-acquire-modexus-solutions-for-14_5b-in-all-cash-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-          }
-        ],
-        "published": "2026-12-08T23:24:53+00:00"
       },
       {
         "headline": "Lululemon says it will exit footwear category, reports declining sales",
@@ -170,23 +170,23 @@
           ]
         },
         {
-          "text": "Samsung buys Modexus Solutions for $14.5 billion in all cash, pushing into AI cooling.",
-          "topic_ids": [
-            2
-          ],
-          "sources": [
-            "CNBC",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "text": "Tesla-SpaceX merger is off; one analyst sees Tesla stock falling another 26%.",
+          "text": "Tesla-SpaceX merger called off; one analyst sees Tesla stock falling another 26%.",
           "topic_ids": [
             4
           ],
           "sources": [
             "MarketWatch",
             "NPR"
+          ]
+        },
+        {
+          "text": "Anthropic restricts Claude models from being used to break cryptography.",
+          "topic_ids": [
+            1
+          ],
+          "sources": [
+            "BBC",
+            "CNBC"
           ]
         },
         {
@@ -201,7 +201,7 @@
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-08T23:59:27+00:00"
+      "written_at": "2026-12-09T04:58:25+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1189,9 +1189,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           5.016
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          5.0
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "fetched_at": "2026-12-09T04:58:10+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1204,16 +1208,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 5.016,
-      "change": 0.012,
-      "change_pct": 0.2398,
-      "prev_close": 5.004,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "value": 5.0,
+      "change": -0.008,
+      "change_pct": -0.1597,
+      "prev_close": 5.008,
+      "day_open": 5.014,
+      "day_high": 5.018,
+      "day_low": 4.985,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-08T18:58:38.000-0500",
+      "as_of": "2026-12-08T23:57:14.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2191,11 +2195,17 @@
         [
           "2026-12-08T23:59:14+00:00",
           4.824
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          4.807
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
+        "change": "change",
+        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -2204,16 +2214,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.824,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 4.807,
+      "change": -0.017,
+      "change_pct": 0.0352,
       "prev_close": 4.824,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "day_open": 4.824,
+      "day_high": 4.826,
+      "day_low": 4.794,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-08T18:56:12.000-0500",
+      "as_of": "2026-12-08T23:57:38.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3195,9 +3205,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           5.384
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          5.365
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3210,16 +3224,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.384,
-      "change": 0.017,
-      "change_pct": -0.25,
+      "value": 5.365,
+      "change": -0.002,
+      "change_pct": 0.0313,
       "prev_close": 5.367,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "day_open": 5.382,
+      "day_high": 5.384,
+      "day_low": 5.355,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-08T18:57:34.000-0500",
+      "as_of": "2026-12-08T23:57:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3259,12 +3273,12 @@
           1.0555147783251275
         ]
       ],
-      "value": 1.1025147783251272,
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "value": 1.0865147783251272,
+      "fetched_at": "2026-12-09T04:58:10+00:00",
       "as_of": "2026-10-01",
-      "prev_close": 1.0024690223967259,
-      "change": 0.10004575592840137,
-      "change_pct": 9.979934910029407,
+      "prev_close": 1.0064690223967263,
+      "change": 0.08004575592840091,
+      "change_pct": 7.953126638491688,
       "stale": false
     },
     {
@@ -4206,7 +4220,7 @@
           7257.08
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5180,7 +5194,7 @@
           24026.105
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:09+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6166,7 +6180,7 @@
           21.83
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7230,9 +7244,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           1.0861
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          1.0864
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7245,16 +7263,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0861,
-      "change": -0.0002,
-      "change_pct": -0.0184,
+      "value": 1.0864,
+      "change": 0.0001,
+      "change_pct": 0.0092,
       "prev_close": 1.0863,
       "day_open": 1.0863,
-      "day_high": 1.0866,
-      "day_low": 1.0862,
+      "day_high": 1.0869,
+      "day_low": 1.0858,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-08T18:58:00.000-0500",
+      "as_of": "2026-12-08T23:58:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8280,9 +8298,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           0.8557
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          0.8552
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8295,16 +8317,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8557,
-      "change": -0.0001,
-      "change_pct": -0.0117,
+      "value": 0.8552,
+      "change": -0.0006,
+      "change_pct": -0.0701,
       "prev_close": 0.8558,
       "day_open": 0.8562,
-      "day_high": 0.8562,
-      "day_low": 0.8557,
+      "day_high": 0.8563,
+      "day_low": 0.8547,
       "year_high": 0.86,
       "year_low": 0.76,
-      "as_of": "2026-12-08T18:59:00.000-0500",
+      "as_of": "2026-12-08T23:57:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9326,9 +9348,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           3778.1
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          3807.4
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9341,16 +9367,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3778.1,
-      "change": -19.0,
-      "change_pct": -0.5,
+      "value": 3807.4,
+      "change": 10.3,
+      "change_pct": 0.27,
       "prev_close": 3797.1,
       "day_open": 3784.1,
-      "day_high": 3785.9,
-      "day_low": 3774.2,
+      "day_high": 3809.3,
+      "day_low": 3760.5,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-08T18:49:06.000-0500",
+      "as_of": "2026-12-08T23:48:04.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10372,9 +10398,13 @@
         [
           "2026-12-08T23:59:14+00:00",
           82.13
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          82.4
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10387,16 +10417,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 82.13,
-      "change": -0.16,
-      "change_pct": -0.19,
+      "value": 82.4,
+      "change": 0.11,
+      "change_pct": 0.13,
       "prev_close": 82.29,
       "day_open": 82.27,
-      "day_high": 82.28,
-      "day_low": 82.12,
+      "day_high": 82.49,
+      "day_low": 81.9,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-08T18:48:58.000-0500",
+      "as_of": "2026-12-08T23:48:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11270,13 +11300,15 @@
         [
           "2026-12-08T23:59:14+00:00",
           129.86
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          129.86
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:10+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "value": "last",
-        "change": "change",
-        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -11286,16 +11318,16 @@
         "_symbol": "NVDA"
       },
       "value": 129.86,
-      "change": -1.01,
-      "change_pct": -0.77,
-      "prev_close": 130.87,
-      "day_open": 130.77,
-      "day_high": 132.93,
-      "day_low": 128.75,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 129.86,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-08T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-08",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12172,13 +12204,15 @@
         [
           "2026-12-08T23:59:14+00:00",
           422.91
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          422.91
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:11+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "value": "last",
-        "change": "change",
-        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -12188,16 +12222,16 @@
         "_symbol": "SMH"
       },
       "value": 422.91,
-      "change": -0.41,
-      "change_pct": -0.1,
-      "prev_close": 423.32,
-      "day_open": 427.3,
-      "day_high": 430.85,
-      "day_low": 418.72,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 422.91,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-08T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-08",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13074,14 +13108,18 @@
         [
           "2026-12-08T23:59:14+00:00",
           58.27550474846633
+        ],
+        [
+          "2026-12-09T04:58:14+00:00",
+          58.27550474846633
         ]
       ],
       "value": 58.27550474846633,
-      "fetched_at": "2026-12-08T23:59:09+00:00",
-      "as_of": "2026-12-08T16:15:00.000-0500",
-      "prev_close": 58.610959579316976,
-      "change": -0.33545483085064376,
-      "change_pct": -0.5723414754823795,
+      "fetched_at": "2026-12-09T04:58:11+00:00",
+      "as_of": "2026-12-08",
+      "prev_close": 58.554192846283996,
+      "change": -0.278688097817664,
+      "change_pct": -0.47594900428270576,
       "stale": false
     },
     {
@@ -13247,7 +13285,7 @@
           3.63
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:11+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -13429,7 +13467,7 @@
           0.96
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:11+00:00",
+      "fetched_at": "2026-12-09T04:58:12+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "783"
@@ -13519,7 +13557,7 @@
           302.969
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:11+00:00",
+      "fetched_at": "2026-12-09T04:58:13+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13607,7 +13645,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:12+00:00",
+      "fetched_at": "2026-12-09T04:58:13+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13683,7 +13721,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:13+00:00",
+      "fetched_at": "2026-12-09T04:58:14+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13732,7 +13770,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-08T23:59:12+00:00",
+      "fetched_at": "2026-12-09T04:58:13+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -13902,7 +13940,7 @@
           3.913485221674873
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:13+00:00",
+      "fetched_at": "2026-12-09T04:58:14+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14085,7 +14123,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-08T23:59:14+00:00",
+      "fetched_at": "2026-12-09T04:58:14+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
