@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T20:03:23+00:00",
+  "generated_at": "2026-12-10T04:00:07+00:00",
   "briefing": {
-    "captured_at": "2026-12-09T20:03:25+00:00",
+    "captured_at": "2026-12-10T04:00:10+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -16,11 +16,51 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video",
+        "headline": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+        "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia",
         "sources": [
           "BBC",
-          "Bloomberg",
+          "CNBC",
+          "Fortune",
+          "MarketWatch",
+          "NPR"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "BBC",
+            "headline": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Nvidia\u2019s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+          },
+          {
+            "source": "Fortune",
+            "headline": "\u2018Lack of candor\u2019 cost Jensen Huang $189 million. Nvidia\u2019s delayed filing shows he\u2019s back at a $1 salary",
+            "url": "https://fortune.com/2026/12/09/nvidia-10-q-filing-jensen-huang-investigation/"
+          },
+          {
+            "source": "MarketWatch",
+            "headline": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+            "url": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories"
+          },
+          {
+            "source": "NPR",
+            "headline": "Jensen Huang didn't start the leather jacket trend, and he won't end it either",
+            "url": "https://www.npr.org/2026/12/09/nx-s1-6068124/leather-jacket-jensen-huang-nvidia"
+          }
+        ],
+        "published": "2026-12-10T03:13:46+00:00"
+      },
+      {
+        "headline": "Fed raises interest rates as Trump demands a cut - here's what it means",
+        "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+        "sources": [
+          "BBC",
+          "CNBC",
           "Fortune",
           "Guardian"
         ],
@@ -32,13 +72,13 @@
             "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Bloomberg",
-            "headline": "Fed Rejects Trump and Raises Interest Rates by 25 Bps",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-rejects-trump-and-raises-benchmark-rate-by-25-bps-video"
+            "source": "CNBC",
+            "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+            "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
           },
           {
             "source": "Fortune",
-            "headline": "Fed unanimously hikes rates to 4%-4.25% and signals two more next year\u2014four days after Trump\u2019s aide emailed governors demanding \u2018giant\u2019 cut",
+            "headline": "Fed unanimously hikes rates to 4%\u20134.25% and signals two more next year\u2014four days after Trump\u2019s aide emailed governors demanding \u2018giant\u2019 cut",
             "url": "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/"
           },
           {
@@ -47,7 +87,40 @@
             "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
           }
         ],
-        "published": "2026-12-09T19:28:25+00:00"
+        "published": "2026-12-09T21:05:59+00:00"
+      },
+      {
+        "headline": "Warsh\u2019s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put",
+        "sources": [
+          "Bloomberg",
+          "CNBC",
+          "Fortune"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "Bloomberg",
+            "headline": "Warsh\u2019s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+            "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+          },
+          {
+            "source": "Fortune",
+            "headline": "\u2018I heard about it from them\u2019: Kevin Warsh says Fed governors shrugged off Trump\u2019s email and voted to hike",
+            "url": "https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp/"
+          },
+          {
+            "source": "Fortune",
+            "headline": "\u2018The whole ecosystem somewhat at risk\u2019: Top Wall Street CEO sounds the alarm about the Nvidia scandal",
+            "url": "https://fortune.com/2026/12/09/apollo-marc-rowan-nvidia-ai-financing-risk/"
+          }
+        ],
+        "published": "2026-12-10T01:14:46+00:00"
       },
       {
         "headline": "Anthropic tries to block Claude AI from being used to crack security systems",
@@ -75,148 +148,98 @@
             "url": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
           }
         ],
-        "published": "2026-12-09T19:38:02+00:00"
+        "published": "2026-12-09T22:35:23+00:00"
       },
       {
-        "headline": "Fed Chair Warsh Says Inflation Is Too High",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-chair-warsh-says-inflation-is-too-high-video",
+        "headline": "Samurai Bond Sales Hit Seven-Year High in Global Funding Race",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race",
         "sources": [
           "Bloomberg",
-          "Seeking Alpha"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "Bloomberg",
-            "headline": "Fed Chair Warsh Says Inflation Is Too High",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-chair-warsh-says-inflation-is-too-high-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Rate Hike Will Help Fed Hit Inflation Goal, Warsh Says",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-09/rate-hike-will-help-fed-hit-inflation-goal-warsh-says-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Fed\u2019s Inflation Expectation \u2018Pretty Nasty,\u2019 JPMorgan\u2019s Michele Says",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-09/fed-inflation-expectation-pretty-nasty-jpm-s-michele-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "US Stocks Drop as Traders Digest Fed\u2019s Move, Brace for Warsh",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings"
-          },
-          {
-            "source": "Seeking Alpha",
-            "headline": "The Fed expects to change the dot plot in the new year: Warsh press conference",
-            "url": "https://seekingalpha.com/news/4680910-the-fed-expects-to-change-the-dot-plot-in-the-new-year-warsh-press-conference?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-          }
-        ],
-        "published": "2026-12-09T19:59:32+00:00"
-      },
-      {
-        "headline": "Hackers access Hargreaves Lansdown client data after cyber-attack",
-        "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack",
-        "sources": [
-          "BBC",
           "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "BBC",
-            "headline": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-            "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss"
+            "source": "Bloomberg",
+            "headline": "Japan Five-Year Bond Sale Demand In Line With 12-Month Average",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/japan-five-year-bond-sale-demand-in-line-with-12-month-average-mxh0bg3b"
+          },
+          {
+            "source": "Bloomberg",
+            "headline": "Samurai Bond Sales Hit Seven-Year High in Global Funding Race",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-10/samurai-bond-sales-hit-seven-year-high-in-global-funding-race"
           },
           {
             "source": "Guardian",
-            "headline": "Hackers access Hargreaves Lansdown client data after cyber-attack",
-            "url": "https://www.theguardian.com/business/2026/dec/09/hackers-hargreaves-lansdown-client-data-cyber-attack"
+            "headline": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+            "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas"
           }
         ],
-        "published": "2026-12-09T19:19:54+00:00"
-      },
-      {
-        "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-        "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-            "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-            "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html"
-          }
-        ],
-        "published": "2026-12-09T19:05:14+00:00"
+        "published": "2026-12-10T03:38:05+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Fed hikes 25bps to 4%-4.25% unanimously and signals two more next year, rejecting Trump's demand for a cut.",
-          "topic_ids": [
-            0
-          ],
-          "sources": [
-            "BBC",
-            "Bloomberg",
-            "Fortune",
-            "Guardian"
-          ]
-        },
-        {
-          "text": "Chair Warsh says inflation is too high and the hike helps hit the goal; US stocks drop on the move.",
-          "topic_ids": [
-            2
-          ],
-          "sources": [
-            "Bloomberg",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "text": "Anthropic moves to block Claude from cracking security systems; Rivian details a Claude integration.",
+          "text": "Fed hikes unanimously to 4%-4.25% and signals two more next year; Trump aide Natalie Harp had emailed governors demanding cuts",
           "topic_ids": [
             1
           ],
           "sources": [
             "BBC",
             "CNBC",
-            "CNBC Finance"
-          ]
-        },
-        {
-          "text": "Hargreaves Lansdown says hackers took client account data and NI numbers in a cyber-attack.",
-          "topic_ids": [
-            3
-          ],
-          "sources": [
-            "BBC",
+            "Fortune",
             "Guardian"
           ]
         },
         {
-          "text": "PepsiCo reshuffles US leadership and halts supply chain changes in its turnaround.",
+          "text": "Warsh says governors shrugged off the email; his stock-market jab has Wall Street reassessing the Fed put",
+          "topic_ids": [
+            2
+          ],
+          "sources": [
+            "Bloomberg",
+            "CNBC",
+            "Fortune"
+          ]
+        },
+        {
+          "text": "Huang forfeits up to $189m on resignation and returns at $1 salary; Nvidia warns of possible fines",
+          "topic_ids": [
+            0
+          ],
+          "sources": [
+            "BBC",
+            "CNBC",
+            "Fortune",
+            "MarketWatch",
+            "NPR"
+          ]
+        },
+        {
+          "text": "A top Wall Street CEO says the Nvidia scandal puts \"the whole ecosystem somewhat at risk\"",
+          "topic_ids": [
+            2
+          ],
+          "sources": [
+            "Bloomberg",
+            "CNBC",
+            "Fortune"
+          ]
+        },
+        {
+          "text": "Samurai bond sales hit a seven-year high; Japan's five-year auction demand matches its 12-month average",
           "topic_ids": [
             4
           ],
           "sources": [
-            "CNBC",
-            "CNBC Finance"
+            "Bloomberg",
+            "Guardian"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-09T20:03:37+00:00"
+      "written_at": "2026-12-10T04:00:22+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1212,9 +1235,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           4.933
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          4.941
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1227,16 +1254,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.933,
-      "change": -0.075,
-      "change_pct": -1.4976,
-      "prev_close": 5.008,
-      "day_open": 5.014,
-      "day_high": 5.018,
-      "day_low": 4.929,
+      "value": 4.941,
+      "change": 0.004,
+      "change_pct": 0.081,
+      "prev_close": 4.937,
+      "day_open": 4.963,
+      "day_high": 4.967,
+      "day_low": 4.925,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-09T15:03:12.000-0500",
+      "as_of": "2026-12-09T22:57:04.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2222,9 +2249,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           4.771
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          4.778
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2237,16 +2268,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.771,
-      "change": -0.053,
-      "change_pct": 0.1016,
-      "prev_close": 4.824,
-      "day_open": 4.824,
-      "day_high": 4.862,
-      "day_low": 4.769,
+      "value": 4.778,
+      "change": -0.002,
+      "change_pct": 0.0039,
+      "prev_close": 4.78,
+      "day_open": 4.803,
+      "day_high": 4.809,
+      "day_low": 4.765,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-09T15:03:08.000-0500",
+      "as_of": "2026-12-09T22:59:12.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3236,9 +3267,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           5.31
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          5.317
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3251,16 +3286,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.31,
-      "change": -0.057,
-      "change_pct": 0.8594,
-      "prev_close": 5.367,
-      "day_open": 5.382,
-      "day_high": 5.384,
-      "day_low": 5.299,
-      "year_high": 5.73,
-      "year_low": 4.6,
-      "as_of": "2026-12-09T15:03:12.000-0500",
+      "value": 5.317,
+      "change": 0.005,
+      "change_pct": -0.0781,
+      "prev_close": 5.312,
+      "day_open": 5.335,
+      "day_high": 5.337,
+      "day_low": 5.301,
+      "year_high": 5.34,
+      "year_low": 0.0,
+      "as_of": "2026-12-09T22:59:51.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3300,12 +3335,12 @@
           1.0555147783251275
         ]
       ],
-      "value": 1.019514778325127,
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "value": 1.027514778325127,
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "as_of": "2026-10-01",
-      "prev_close": 1.0064690223967263,
-      "change": 0.013045755928400737,
-      "change_pct": 1.296190507417168,
+      "prev_close": 0.9354690223967266,
+      "change": 0.09204575592840047,
+      "change_pct": 9.83953008861521,
       "stale": false
     },
     {
@@ -4249,9 +4284,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           7220.26
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          7258.07
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4264,16 +4303,16 @@
         "year_low": "yrloprice",
         "_symbol": ".SPX"
       },
-      "value": 7220.26,
-      "change": -36.82,
-      "change_pct": -0.51,
+      "value": 7258.07,
+      "change": 0.99,
+      "change_pct": 0.01,
       "prev_close": 7257.08,
       "day_open": 7239.39,
       "day_high": 7287.51,
-      "day_low": 7179.31,
+      "day_low": 7157.31,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-09T15:03:13.000-0500",
+      "as_of": "2026-12-09T16:52:42.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5227,9 +5266,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           23925.656
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          24063.382
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:02+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5242,16 +5285,16 @@
         "year_low": "yrloprice",
         "_symbol": ".IXIC"
       },
-      "value": 23925.656,
-      "change": -100.448,
-      "change_pct": -0.42,
+      "value": 24063.382,
+      "change": 37.277,
+      "change_pct": 0.16,
       "prev_close": 24026.105,
       "day_open": 23920.439,
       "day_high": 24159.428,
-      "day_low": 23777.838,
+      "day_low": 23674.977,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-09T15:03:15.000-0500",
+      "as_of": "2026-12-09T17:15:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6217,9 +6260,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           21.47
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          20.73
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6232,16 +6279,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 21.47,
-      "change": -0.36,
-      "change_pct": -1.65,
+      "value": 20.73,
+      "change": -1.1,
+      "change_pct": -5.04,
       "prev_close": 21.83,
       "day_open": 22.71,
-      "day_high": 23.1,
-      "day_low": 20.61,
+      "day_high": 23.33,
+      "day_low": 20.47,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-09T15:03:01.000-0500",
+      "as_of": "2026-12-09T16:15:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7291,9 +7338,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           1.0887
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          1.0882
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7306,16 +7357,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0887,
-      "change": 0.0024,
-      "change_pct": 0.2209,
-      "prev_close": 1.0863,
-      "day_open": 1.0863,
-      "day_high": 1.0893,
-      "day_low": 1.0814,
+      "value": 1.0882,
+      "change": -0.0006,
+      "change_pct": -0.0551,
+      "prev_close": 1.0888,
+      "day_open": 1.0889,
+      "day_high": 1.0897,
+      "day_low": 1.0875,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-09T15:03:00.000-0500",
+      "as_of": "2026-12-09T22:59:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8349,9 +8400,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           0.8533
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          0.8523
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:17+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8364,16 +8419,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8533,
-      "change": -0.0025,
-      "change_pct": -0.2921,
-      "prev_close": 0.8558,
-      "day_open": 0.8562,
-      "day_high": 0.8592,
-      "day_low": 0.8529,
+      "value": 0.8523,
+      "change": -0.0007,
+      "change_pct": -0.0821,
+      "prev_close": 0.853,
+      "day_open": 0.8527,
+      "day_high": 0.8544,
+      "day_low": 0.8518,
       "year_high": 0.86,
       "year_low": 0.76,
-      "as_of": "2026-12-09T15:03:00.000-0500",
+      "as_of": "2026-12-09T22:59:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9403,9 +9458,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           3798.4
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          3804.1
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9418,16 +9477,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3798.4,
-      "change": 1.3,
-      "change_pct": 0.03,
-      "prev_close": 3797.1,
-      "day_open": 3784.1,
-      "day_high": 3841.7,
-      "day_low": 3740.0,
-      "year_high": 5586.2,
-      "year_low": 3425.2,
-      "as_of": "2026-12-09T14:53:05.000-0500",
+      "value": 3804.1,
+      "change": 2.3,
+      "change_pct": 0.06,
+      "prev_close": 3801.8,
+      "day_open": 3857.7,
+      "day_high": 3867.1,
+      "day_low": 3776.7,
+      "year_high": 3867.1,
+      "year_low": 0.0,
+      "as_of": "2026-12-09T22:49:54.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10457,9 +10516,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           82.08
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          81.98
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10472,16 +10535,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 82.08,
-      "change": -0.21,
-      "change_pct": -0.26,
-      "prev_close": 82.29,
-      "day_open": 82.27,
-      "day_high": 83.34,
-      "day_low": 81.72,
-      "year_high": 119.48,
-      "year_low": 54.98,
-      "as_of": "2026-12-09T14:53:16.000-0500",
+      "value": 81.98,
+      "change": -0.03,
+      "change_pct": -0.04,
+      "prev_close": 82.01,
+      "day_open": 82.36,
+      "day_high": 82.38,
+      "day_low": 81.21,
+      "year_high": 82.38,
+      "year_low": 0.0,
+      "as_of": "2026-12-09T22:49:54.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11363,9 +11426,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           131.26
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          132.82
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11378,17 +11445,17 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 131.26,
-      "change": 1.4,
-      "change_pct": 1.08,
-      "prev_close": 129.86,
-      "day_open": 129.96,
-      "day_high": 134.39,
-      "day_low": 129.71,
+      "value": 132.82,
+      "change": 2.96,
+      "change_pct": 2.28,
+      "prev_close": 132.82,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-09T15:03:14.710-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-09",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12273,9 +12340,13 @@
         [
           "2026-12-09T20:03:23+00:00",
           428.59
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          435.76
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:03+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12288,17 +12359,17 @@
         "year_low": "yrloprice",
         "_symbol": "SMH"
       },
-      "value": 428.59,
-      "change": 5.67,
-      "change_pct": 1.34,
-      "prev_close": 422.91,
-      "day_open": 422.18,
-      "day_high": 434.28,
-      "day_low": 421.76,
+      "value": 435.76,
+      "change": 12.85,
+      "change_pct": 3.04,
+      "prev_close": 435.76,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-09T15:03:06.438-0500",
-      "market_status": "REG_MKT",
+      "as_of": "2026-12-09",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13183,14 +13254,18 @@
         [
           "2026-12-09T20:03:23+00:00",
           59.35935825025691
+        ],
+        [
+          "2026-12-10T04:00:07+00:00",
+          60.037999082400695
         ]
       ],
-      "value": 59.35935825025691,
-      "fetched_at": "2026-12-09T20:03:17+00:00",
-      "as_of": "2026-12-09T15:03:06.438-0500",
-      "prev_close": 58.27550474846633,
-      "change": 1.0838535017905784,
-      "change_pct": 1.859878359644929,
+      "value": 60.037999082400695,
+      "fetched_at": "2026-12-10T04:00:02+00:00",
+      "as_of": "2026-12-09",
+      "prev_close": 60.046189376443415,
+      "change": -0.00819029404271987,
+      "change_pct": -0.013639989694221939,
       "stale": false
     },
     {
@@ -13356,7 +13431,7 @@
           3.6
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:04+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "785"
@@ -13538,7 +13613,7 @@
           0.95
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:18+00:00",
+      "fetched_at": "2026-12-10T04:00:04+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -13575,10 +13650,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2023-07-30",
-          32.681000000000004
-        ],
         [
           "2023-10-29",
           44.870000000000005
@@ -13626,25 +13697,29 @@
         [
           "2026-07-26",
           302.969
+        ],
+        [
+          "2026-10-25",
+          361.807
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:19+00:00",
+      "fetched_at": "2026-12-10T04:00:04+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
-        "_quarters": "72",
+        "_quarters": "73",
         "_tags": "Revenues"
       },
-      "value": 302.969,
-      "change": 49.47799999999998,
-      "change_pct": 19.518641687476073,
-      "prev_close": 253.491,
+      "value": 361.807,
+      "change": 58.83800000000002,
+      "change_pct": 19.420468760830325,
+      "prev_close": 302.969,
       "day_open": null,
       "day_high": null,
       "day_low": null,
       "year_high": null,
       "year_low": null,
-      "as_of": "2026-07-26",
+      "as_of": "2026-10-25",
       "market_status": "",
       "instrument_name": "Nvidia Revenue (TTM)",
       "stale": false
@@ -13716,7 +13791,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:21+00:00",
+      "fetched_at": "2026-12-10T04:00:06+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13792,7 +13867,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:22+00:00",
+      "fetched_at": "2026-12-10T04:00:07+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13841,7 +13916,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-09T20:03:21+00:00",
+      "fetched_at": "2026-12-10T04:00:06+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14011,7 +14086,7 @@
           3.913485221674873
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:22+00:00",
+      "fetched_at": "2026-12-10T04:00:07+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14194,7 +14269,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-09T20:03:23+00:00",
+      "fetched_at": "2026-12-10T04:00:07+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
