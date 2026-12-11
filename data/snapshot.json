@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11T10:30:49+00:00",
+  "generated_at": "2026-12-11T22:57:53+00:00",
   "briefing": {
-    "captured_at": "2026-12-11T10:30:51+00:00",
+    "captured_at": "2026-12-11T22:57:55+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -16,124 +16,46 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+        "headline": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+        "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
         "sources": [
-          "BBC",
           "CNBC",
-          "Fortune",
-          "Guardian",
+          "CNBC Finance",
           "MarketWatch"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "BBC",
-            "headline": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-            "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+            "source": "CNBC",
+            "headline": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
+            "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html"
           },
           {
             "source": "CNBC",
-            "headline": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-            "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
-          },
-          {
-            "source": "CNBC",
-            "headline": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
-            "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
-          },
-          {
-            "source": "Fortune",
-            "headline": "Colette Kress gets $20 million for 11 days as Nvidia CEO\u2014and she, Tim Teter, and Debora Shoquist each get $15 million more to stay",
-            "url": "https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/"
-          },
-          {
-            "source": "Guardian",
-            "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
-            "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
-            "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
-          },
-          {
-            "source": "MarketWatch",
-            "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-            "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
-          }
-        ],
-        "published": "2026-12-11T02:42:20+00:00"
-      },
-      {
-        "headline": "Stock futures drop as inflation worries resurface",
-        "url": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-        "sources": [
-          "Bloomberg",
-          "Seeking Alpha"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "Bloomberg",
-            "headline": "US Stock Index Futures Drop as AI Selloff Extends Into Friday",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday"
-          },
-          {
-            "source": "Seeking Alpha",
-            "headline": "Stock futures drop as inflation worries resurface",
-            "url": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
-          }
-        ],
-        "published": "2026-12-11T09:21:56+00:00"
-      },
-      {
-        "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-        "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-            "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
+            "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+            "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
           },
           {
             "source": "CNBC Finance",
-            "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-            "url": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html"
-          }
-        ],
-        "published": "2026-12-11T09:00:01+00:00"
-      },
-      {
-        "headline": "Who is Time Person of The Year Dario Amodei?",
-        "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-        "sources": [
-          "BBC",
-          "CNBC"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "BBC",
-            "headline": "Who is Time Person of The Year Dario Amodei?",
-            "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+            "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+            "url": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html"
           },
           {
-            "source": "CNBC",
-            "headline": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-            "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
+            "source": "MarketWatch",
+            "headline": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+            "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+          },
+          {
+            "source": "MarketWatch",
+            "headline": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+            "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-11T04:44:15+00:00"
+        "published": "2026-12-11T22:23:00+00:00"
       },
       {
-        "headline": "Inflation stays high at 3.7% in November even as gas prices fall",
-        "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+        "headline": "Can Jensen Huang survive as Nvidia CEO?",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
         "sources": [
           "CNBC",
           "NPR"
@@ -142,55 +64,101 @@
         "variants": [
           {
             "source": "CNBC",
-            "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-            "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
-          },
-          {
-            "source": "CNBC",
-            "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-            "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+            "headline": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+            "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
           },
           {
             "source": "NPR",
-            "headline": "Inflation stays high at 3.7% in November even as gas prices fall",
-            "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+            "headline": "Can Jensen Huang survive as Nvidia CEO?",
+            "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo"
           }
         ],
-        "published": "2026-12-10T22:57:36+00:00"
+        "published": "2026-12-11T22:29:18+00:00"
+      },
+      {
+        "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+        "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+        "sources": [
+          "CNBC",
+          "CNBC Finance"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+          },
+          {
+            "source": "CNBC Finance",
+            "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
+          }
+        ],
+        "published": "2026-12-11T21:43:24+00:00"
+      },
+      {
+        "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+        "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+        "sources": [
+          "Bloomberg",
+          "CNBC"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "Bloomberg",
+            "headline": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
+            "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+            "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
+          }
+        ],
+        "published": "2026-12-11T21:25:41+00:00"
+      },
+      {
+        "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+        "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+        "sources": [
+          "CNBC",
+          "CNBC Finance"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+            "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
+          },
+          {
+            "source": "CNBC Finance",
+            "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+            "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html"
+          }
+        ],
+        "published": "2026-12-11T19:25:30+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Huang tells Congress Nvidia will overhaul chip sales to curb smuggling; lawmakers unsatisfied after hearing",
+          "text": "Principal Financial stock falls after a cyber incident locks customers out of 401(k)s; Amex, McCormick warn of disruption",
           "topic_ids": [
             0
           ],
           "sources": [
-            "BBC",
             "CNBC",
-            "Fortune",
-            "Guardian",
+            "CNBC Finance",
             "MarketWatch"
           ]
         },
         {
-          "text": "Nvidia stock erases gains from Huang's return, down nearly $1 trillion in market cap since",
+          "text": "Scrutiny grows over Trump's role in Jensen Huang's return as Nvidia's crisis deepens",
           "topic_ids": [
-            0
-          ],
-          "sources": [
-            "BBC",
-            "CNBC",
-            "Fortune",
-            "Guardian",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "November CPI dips but annual inflation holds at 3.7%; budget deficit up 28% on debt financing",
-          "topic_ids": [
-            4
+            1
           ],
           "sources": [
             "CNBC",
@@ -198,28 +166,38 @@
           ]
         },
         {
-          "text": "US stock futures drop as the AI selloff extends into Friday and inflation worries resurface",
-          "topic_ids": [
-            1
-          ],
-          "sources": [
-            "Bloomberg",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "text": "Anthropic's Dario Amodei named Time Person of the Year, wrong-footing prediction markets",
+          "text": "Netflix rallies on reported $4 billion deal for U.S. rights to the 2030 and 2034 World Cups, outbidding Amazon",
           "topic_ids": [
             3
           ],
           "sources": [
-            "BBC",
+            "Bloomberg",
             "CNBC"
+          ]
+        },
+        {
+          "text": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, widening use beyond obesity",
+          "topic_ids": [
+            2
+          ],
+          "sources": [
+            "CNBC",
+            "CNBC Finance"
+          ]
+        },
+        {
+          "text": "U.S. hemp THC restrictions take effect after a shopper buying rush",
+          "topic_ids": [
+            4
+          ],
+          "sources": [
+            "CNBC",
+            "CNBC Finance"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-11T10:31:03+00:00"
+      "written_at": "2026-12-11T22:58:05+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1235,9 +1213,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           4.905
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          4.895
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1250,16 +1232,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.905,
-      "change": -0.024,
-      "change_pct": -0.4869,
+      "value": 4.895,
+      "change": -0.034,
+      "change_pct": -0.6898,
       "prev_close": 4.929,
       "day_open": 4.899,
-      "day_high": 4.915,
-      "day_low": 4.871,
+      "day_high": 4.917,
+      "day_low": 4.853,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-11T05:29:56.000-0500",
+      "as_of": "2026-12-11T17:05:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2265,9 +2247,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           4.736
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          4.761
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2280,16 +2266,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.736,
-      "change": -0.035,
-      "change_pct": 0.0703,
+      "value": 4.761,
+      "change": -0.01,
+      "change_pct": 0.0234,
       "prev_close": 4.771,
       "day_open": 4.748,
-      "day_high": 4.763,
-      "day_low": 4.706,
+      "day_high": 4.767,
+      "day_low": 4.691,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-11T05:30:02.000-0500",
+      "as_of": "2026-12-11T17:05:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3299,9 +3285,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           5.294
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          5.28
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3314,16 +3304,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.294,
-      "change": -0.01,
-      "change_pct": 0.1484,
+      "value": 5.28,
+      "change": -0.024,
+      "change_pct": 0.3633,
       "prev_close": 5.304,
       "day_open": 5.274,
-      "day_high": 5.301,
-      "day_low": 5.256,
+      "day_high": 5.302,
+      "day_low": 5.248,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-11T05:30:02.000-0500",
+      "as_of": "2026-12-11T17:05:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3367,12 +3357,12 @@
           1.2339894916111769
         ]
       ],
-      "value": 1.2279894916111775,
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "value": 1.2179894916111769,
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "as_of": "2026-11-01",
       "prev_close": 1.0155147783251275,
-      "change": 0.21247471328605005,
-      "change_pct": 20.92285782748344,
+      "change": 0.20247471328604938,
+      "change_pct": 19.938135574943352,
       "stale": false
     },
     {
@@ -4332,9 +4322,13 @@
         [
           "2026-12-11T06:29:15+00:00",
           7046.57
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          7066.17
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4347,16 +4341,16 @@
         "year_low": "yrloprice",
         "_symbol": ".SPX"
       },
-      "value": 7046.57,
-      "change": -211.5,
-      "change_pct": -2.91,
+      "value": 7066.17,
+      "change": 19.6,
+      "change_pct": 0.28,
       "prev_close": 7046.57,
-      "day_open": 7206.08,
-      "day_high": 7266.13,
-      "day_low": 7038.67,
+      "day_open": 7035.73,
+      "day_high": 7124.74,
+      "day_low": 7029.13,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11T16:39:52.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5326,9 +5320,13 @@
         [
           "2026-12-11T06:29:15+00:00",
           23334.339
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          23587.962
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5341,16 +5339,16 @@
         "year_low": "yrloprice",
         "_symbol": ".IXIC"
       },
-      "value": 23334.339,
-      "change": -729.043,
-      "change_pct": -3.03,
+      "value": 23587.962,
+      "change": 253.622,
+      "change_pct": 1.09,
       "prev_close": 23334.339,
-      "day_open": 23872.022,
-      "day_high": 24194.921,
-      "day_low": 23303.292,
+      "day_open": 23358.511,
+      "day_high": 23717.384,
+      "day_low": 23278.072,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11T17:15:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6336,9 +6334,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           26.05
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          23.25
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:10+00:00",
+      "fetched_at": "2026-12-11T22:57:13+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6351,16 +6353,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 26.05,
-      "change": -0.18,
-      "change_pct": -0.69,
+      "value": 23.25,
+      "change": -2.98,
+      "change_pct": -11.36,
       "prev_close": 26.23,
       "day_open": 27.37,
       "day_high": 27.95,
-      "day_low": 25.79,
+      "day_low": 22.68,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-11T05:30:01.000-0500",
+      "as_of": "2026-12-11T16:15:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7430,13 +7432,15 @@
         [
           "2026-12-11T10:30:49+00:00",
           1.0831
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          1.0782
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
-        "change": "change",
-        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -7445,16 +7449,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0831,
-      "change": 0.007,
-      "change_pct": 0.6505,
-      "prev_close": 1.0761,
-      "day_open": 1.0761,
-      "day_high": 1.0849,
-      "day_low": 1.0761,
+      "value": 1.0782,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 1.0782,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-11T05:30:00.000-0500",
+      "as_of": "2026-12-11T16:59:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8508,13 +8512,15 @@
         [
           "2026-12-11T10:30:49+00:00",
           0.8571
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          0.8629
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
-        "change": "change",
-        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -8523,16 +8529,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8571,
-      "change": -0.008,
-      "change_pct": -0.9247,
-      "prev_close": 0.8651,
-      "day_open": 0.8653,
-      "day_high": 0.8658,
-      "day_low": 0.8553,
+      "value": 0.8629,
+      "change": 0.0,
+      "change_pct": 0.0,
+      "prev_close": 0.8629,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 0.87,
       "year_low": 0.76,
-      "as_of": "2026-12-11T05:29:00.000-0500",
+      "as_of": "2026-12-11T16:59:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9582,9 +9588,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           3743.6
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          3753.4
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9597,16 +9607,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3743.6,
-      "change": -2.2,
-      "change_pct": -0.06,
+      "value": 3753.4,
+      "change": 7.6,
+      "change_pct": 0.2,
       "prev_close": 3745.8,
       "day_open": 3704.9,
-      "day_high": 3756.5,
+      "day_high": 3763.1,
       "day_low": 3662.3,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-11T05:19:53.000-0500",
+      "as_of": "2026-12-11T17:40:17.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10656,9 +10666,13 @@
         [
           "2026-12-11T10:30:49+00:00",
           78.09
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          76.95
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10671,16 +10685,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 78.09,
-      "change": -3.82,
-      "change_pct": -4.66,
+      "value": 76.95,
+      "change": -4.96,
+      "change_pct": -6.06,
       "prev_close": 81.91,
       "day_open": 81.37,
       "day_high": 81.39,
-      "day_low": 77.55,
+      "day_low": 75.68,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-11T05:20:06.000-0500",
+      "as_of": "2026-12-11T17:39:51.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11574,9 +11588,13 @@
         [
           "2026-12-11T06:29:15+00:00",
           125.57
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          127.53
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11589,17 +11607,17 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 125.57,
-      "change": -7.25,
-      "change_pct": -5.46,
+      "value": 127.53,
+      "change": 1.96,
+      "change_pct": 1.56,
       "prev_close": 125.57,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "day_open": 125.35,
+      "day_high": 128.92,
+      "day_low": 123.88,
       "year_high": 243.37,
-      "year_low": 124.5,
-      "as_of": "2026-12-10",
-      "market_status": "PRE_MKT",
+      "year_low": 123.88,
+      "as_of": "2026-12-11T16:15:00.000-0500",
+      "market_status": "POST_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12496,9 +12514,13 @@
         [
           "2026-12-11T06:29:15+00:00",
           413.49
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          427.03
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:11+00:00",
+      "fetched_at": "2026-12-11T22:57:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12511,17 +12533,17 @@
         "year_low": "yrloprice",
         "_symbol": "SMH"
       },
-      "value": 413.49,
-      "change": -22.27,
-      "change_pct": -5.11,
+      "value": 427.03,
+      "change": 13.54,
+      "change_pct": 3.27,
       "prev_close": 413.49,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "day_open": 416.96,
+      "day_high": 430.0,
+      "day_low": 413.06,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-10",
-      "market_status": "PRE_MKT",
+      "as_of": "2026-12-11T16:15:00.000-0500",
+      "market_status": "POST_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13418,14 +13440,18 @@
         [
           "2026-12-11T06:29:15+00:00",
           58.67961291805801
+        ],
+        [
+          "2026-12-11T22:57:53+00:00",
+          60.43302100006085
         ]
       ],
-      "value": 58.67961291805801,
-      "fetched_at": "2026-12-11T10:30:10+00:00",
-      "as_of": "2026-12-10",
+      "value": 60.43302100006085,
+      "fetched_at": "2026-12-11T22:57:13+00:00",
+      "as_of": "2026-12-11T16:15:00.000-0500",
       "prev_close": 58.67961291805801,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "change": 1.753408082002835,
+      "change_pct": 2.9881043769858318,
       "stale": false
     },
     {
@@ -13446,10 +13472,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2026-10-21",
-          3.27
-        ],
         [
           "2026-10-22",
           3.4
@@ -13589,23 +13611,27 @@
         [
           "2026-12-09",
           3.65
+        ],
+        [
+          "2026-12-10",
+          3.76
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:19+00:00",
+      "fetched_at": "2026-12-11T22:57:24+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "786"
       },
-      "value": 3.65,
-      "change": 0.04999999999999982,
-      "change_pct": 1.388888888888884,
-      "prev_close": 3.6,
+      "value": 3.76,
+      "change": 0.10999999999999988,
+      "change_pct": 3.013698630136983,
+      "prev_close": 3.65,
       "day_open": null,
       "day_high": null,
       "day_low": null,
       "year_high": 3.77,
       "year_low": 3.14,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "market_status": "",
       "instrument_name": "BAMLH0A0HYM2",
       "stale": false
@@ -13628,10 +13654,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2026-10-21",
-          0.88
-        ],
         [
           "2026-10-22",
           0.89
@@ -13771,23 +13793,27 @@
         [
           "2026-12-09",
           0.95
+        ],
+        [
+          "2026-12-10",
+          0.97
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:29+00:00",
+      "fetched_at": "2026-12-11T22:57:34+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "785"
       },
-      "value": 0.95,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 0.97,
+      "change": 0.020000000000000018,
+      "change_pct": 2.105263157894739,
       "prev_close": 0.95,
       "day_open": null,
       "day_high": null,
       "day_low": null,
       "year_high": 0.99,
       "year_low": 0.86,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "market_status": "",
       "instrument_name": "BAMLC0A0CM",
       "stale": false
@@ -13863,7 +13889,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:29+00:00",
+      "fetched_at": "2026-12-11T22:57:34+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13951,7 +13977,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:30+00:00",
+      "fetched_at": "2026-12-11T22:57:35+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14027,7 +14053,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:31+00:00",
+      "fetched_at": "2026-12-11T22:57:35+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14076,7 +14102,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-11T10:30:30+00:00",
+      "fetched_at": "2026-12-11T22:57:35+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14246,7 +14272,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:39+00:00",
+      "fetched_at": "2026-12-11T22:57:43+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14429,7 +14455,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-11T10:30:49+00:00",
+      "fetched_at": "2026-12-11T22:57:53+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
