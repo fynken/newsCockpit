@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T22:02:24+00:00",
+  "generated_at": "2026-12-11T06:29:15+00:00",
   "briefing": {
-    "captured_at": "2026-12-10T22:02:27+00:00",
+    "captured_at": "2026-12-11T06:29:17+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -16,12 +16,13 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Nvidia\u2019s Huang Voices Regret for \u2018Poor Judgment\u2019 on Security",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video",
+        "headline": "What Jensen Huang's $1 Nvidia salary actually means",
+        "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
         "sources": [
           "BBC",
-          "Bloomberg",
           "CNBC",
+          "Fortune",
+          "Guardian",
           "MarketWatch"
         ],
         "corroborated": true,
@@ -32,14 +33,14 @@
             "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Bloomberg",
-            "headline": "Nvidia\u2019s Huang Voices Regret for \u2018Poor Judgment\u2019 on Security",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video"
+            "source": "BBC",
+            "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+            "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Bloomberg",
-            "headline": "Nvidia Shares Close Pennies From Wiping Out Their Huang Bounce",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
+            "source": "BBC",
+            "headline": "What Jensen Huang's $1 Nvidia salary actually means",
+            "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss"
           },
           {
             "source": "CNBC",
@@ -47,67 +48,98 @@
             "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
           },
           {
+            "source": "CNBC",
+            "headline": "Nvidia stock erases gains sparked by Jensen Huang\u2019s surprise return",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+          },
+          {
+            "source": "Fortune",
+            "headline": "Colette Kress gets $20 million for 11 days as Nvidia CEO\u2014and she, Tim Teter, and Debora Shoquist each get $15 million more to stay",
+            "url": "https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/"
+          },
+          {
+            "source": "Guardian",
+            "headline": "Jensen Huang expresses regret in testimony before House intelligence committee",
+            "url": "https://www.theguardian.com/technology/2026/dec/10/jensen-huang-testify-house-intelligence-committee"
+          },
+          {
             "source": "MarketWatch",
-            "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-            "url": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories"
+            "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+            "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-10T22:00:39+00:00"
+        "published": "2026-12-11T02:42:20+00:00"
       },
       {
-        "headline": "What Wall Street Is Saying About the US Stocks Rout",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts",
+        "headline": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
+        "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
         "sources": [
-          "Bloomberg",
           "CNBC",
-          "MarketWatch"
+          "Seeking Alpha"
         ],
         "corroborated": true,
         "variants": [
-          {
-            "source": "Bloomberg",
-            "headline": "Wall Street Sees Record Muni Sales Above $600B in 2027",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-10/wall-street-sees-record-muni-sales-above-600b-in-2027-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "What Wall Street Is Saying About the US Stocks Rout",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-10/us-stocks-slide-amid-ai-rate-hike-worries-wall-street-reacts"
-          },
           {
             "source": "CNBC",
             "headline": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
             "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
           },
           {
-            "source": "MarketWatch",
-            "headline": "Has Nvidia reached \u2018peak negativity\u2019? Wall Street is divided as 10-Q lays bare the mounting risks.",
-            "url": "https://www.marketwatch.com/story/has-nvidia-reached-peak-negativity-wall-street-is-divided-as-10-q-lays-bare-the-mounting-risks-98d73d62?mod=mw_rss_topstories"
+            "source": "Seeking Alpha",
+            "headline": "Asia markets tumble on Wall Street tech selloff; KOSPI plunges nearly 5%",
+            "url": "https://seekingalpha.com/news/4681471-asia-markets-tumble-on-wall-street-tech-selloff-kospi-plunges-nearly-5?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
           }
         ],
-        "published": "2026-12-10T21:24:00+00:00"
+        "published": "2026-12-11T06:15:37+00:00"
       },
       {
-        "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-        "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
+        "headline": "Who is Time Person of The Year Dario Amodei?",
+        "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
         "sources": [
-          "Guardian",
-          "MarketWatch"
+          "BBC",
+          "CNBC"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "Guardian",
-            "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-            "url": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing"
+            "source": "BBC",
+            "headline": "Who is Time Person of The Year Dario Amodei?",
+            "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "MarketWatch",
-            "headline": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-            "url": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+            "source": "CNBC",
+            "headline": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+            "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html"
           }
         ],
-        "published": "2026-12-10T21:28:00+00:00"
+        "published": "2026-12-11T04:44:15+00:00"
+      },
+      {
+        "headline": "Inflation stays high at 3.7% in November even as gas prices fall",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
+        "sources": [
+          "CNBC",
+          "NPR"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+            "url": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
+          },
+          {
+            "source": "CNBC",
+            "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
+            "url": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html"
+          },
+          {
+            "source": "NPR",
+            "headline": "Inflation stays high at 3.7% in November even as gas prices fall",
+            "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+          }
+        ],
+        "published": "2026-12-10T22:57:36+00:00"
       },
       {
         "headline": "Michigan auto industry under pressure from China, Southern states",
@@ -130,91 +162,69 @@
           }
         ],
         "published": "2026-12-10T21:00:01+00:00"
-      },
-      {
-        "headline": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-        "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-            "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-            "url": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html"
-          }
-        ],
-        "published": "2026-12-10T20:48:22+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Huang tells Congress Nvidia will overhaul chip sales to curb smuggling, regrets 'poor judgment' on security",
+          "text": "Nvidia cuts Huang's pay to $1, warns of fines; stock off nearly $1 trillion since his return",
           "topic_ids": [
             0
           ],
           "sources": [
             "BBC",
-            "Bloomberg",
             "CNBC",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "Nvidia shares close near wiping out the Huang bounce; Wall Street splits on whether negativity has peaked",
-          "topic_ids": [
-            0,
-            1
-          ],
-          "sources": [
-            "BBC",
-            "Bloomberg",
-            "CNBC",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "Nscale pauses data-center construction, putting a $44.6 billion Anthropic deal on the line",
-          "topic_ids": [
-            2
-          ],
-          "sources": [
+            "Fortune",
             "Guardian",
             "MarketWatch"
           ]
         },
         {
-          "text": "Wall Street sees record muni sales above $600B in 2027; Nasdaq and Cboe push into tokenized securities",
+          "text": "Huang tells House intelligence committee he regrets the alleged China spy scandal, lawmakers slam him",
           "topic_ids": [
-            1
+            0
           ],
           "sources": [
-            "Bloomberg",
+            "BBC",
             "CNBC",
+            "Fortune",
+            "Guardian",
             "MarketWatch"
           ]
         },
         {
-          "text": "Michigan's auto industry faces pressure from China and Southern states",
+          "text": "November CPI dips but annual inflation holds at 3.7%; budget deficit up 28% on debt financing",
           "topic_ids": [
             3
           ],
           "sources": [
             "CNBC",
-            "CNBC Finance"
+            "NPR"
+          ]
+        },
+        {
+          "text": "Asia markets tumble on Wall Street tech selloff, KOSPI down nearly 5%",
+          "topic_ids": [
+            1
+          ],
+          "sources": [
+            "CNBC",
+            "Seeking Alpha"
+          ]
+        },
+        {
+          "text": "Nasdaq and Cboe accelerate push into tokenized securities",
+          "topic_ids": [
+            1
+          ],
+          "sources": [
+            "CNBC",
+            "Seeking Alpha"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-10T22:02:37+00:00"
+      "written_at": "2026-12-11T06:29:29+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1222,9 +1232,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           4.911
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          4.873
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:43+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1237,16 +1251,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.911,
-      "change": -0.026,
-      "change_pct": -0.5266,
-      "prev_close": 4.937,
-      "day_open": 4.963,
-      "day_high": 4.993,
-      "day_low": 4.907,
+      "value": 4.873,
+      "change": -0.056,
+      "change_pct": -1.1361,
+      "prev_close": 4.929,
+      "day_open": 4.899,
+      "day_high": 4.911,
+      "day_low": 4.871,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-10T17:01:22.000-0500",
+      "as_of": "2026-12-11T01:28:14.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2244,9 +2258,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           4.754
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          4.723
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:43+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2259,16 +2277,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.754,
-      "change": -0.026,
-      "change_pct": 0.0508,
-      "prev_close": 4.78,
-      "day_open": 4.803,
-      "day_high": 4.851,
-      "day_low": 4.752,
+      "value": 4.723,
+      "change": -0.048,
+      "change_pct": 0.0938,
+      "prev_close": 4.771,
+      "day_open": 4.748,
+      "day_high": 4.763,
+      "day_low": 4.721,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-10T17:00:59.000-0500",
+      "as_of": "2026-12-11T01:28:14.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3270,9 +3288,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           5.288
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          5.257
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3285,16 +3307,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.288,
-      "change": -0.024,
-      "change_pct": 0.3594,
-      "prev_close": 5.312,
-      "day_open": 5.335,
-      "day_high": 5.346,
-      "day_low": 5.283,
+      "value": 5.257,
+      "change": -0.047,
+      "change_pct": 0.707,
+      "prev_close": 5.304,
+      "day_open": 5.274,
+      "day_high": 5.285,
+      "day_low": 5.256,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-10T17:01:07.000-0500",
+      "as_of": "2026-12-11T01:26:14.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3338,12 +3360,12 @@
           1.2339894916111769
         ]
       ],
-      "value": 1.2339894916111769,
-      "fetched_at": "2026-12-10T22:01:43+00:00",
+      "value": 1.1959894916111775,
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "as_of": "2026-11-01",
-      "prev_close": 1.0235147783251275,
-      "change": 0.2104747132860494,
-      "change_pct": 20.563915416098705,
+      "prev_close": 1.0155147783251275,
+      "change": 0.18047471328605003,
+      "change_pct": 17.77174661935537,
       "stale": false
     },
     {
@@ -4299,9 +4321,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           7046.57
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          7046.57
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4317,13 +4343,13 @@
       "value": 7046.57,
       "change": -211.5,
       "change_pct": -2.91,
-      "prev_close": 7258.07,
+      "prev_close": 7046.57,
       "day_open": 7206.08,
       "day_high": 7266.13,
       "day_low": 7038.67,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-10T16:26:47.000-0500",
+      "as_of": "2026-12-10",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5289,9 +5315,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           23334.339
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          23334.339
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5307,13 +5337,13 @@
       "value": 23334.339,
       "change": -729.043,
       "change_pct": -3.03,
-      "prev_close": 24063.382,
+      "prev_close": 23334.339,
       "day_open": 23872.022,
       "day_high": 24194.921,
       "day_low": 23303.292,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-10T17:01:42.000-0500",
+      "as_of": "2026-12-10",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6291,9 +6321,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           26.23
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          26.23
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:34+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6315,7 +6349,7 @@
       "day_low": 19.89,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-10T16:15:01.000-0500",
+      "as_of": "2026-12-10",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7377,11 +7411,17 @@
         [
           "2026-12-10T22:02:24+00:00",
           1.0761
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          1.0775
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
+        "change": "change",
+        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -7390,16 +7430,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0761,
-      "change": 0.0,
-      "change_pct": 0.0,
+      "value": 1.0775,
+      "change": 0.0014,
+      "change_pct": 0.1301,
       "prev_close": 1.0761,
       "day_open": 1.0761,
-      "day_high": 1.0761,
-      "day_low": 1.0763,
+      "day_high": 1.0781,
+      "day_low": 1.0761,
       "year_high": 1.21,
       "year_low": 1.08,
-      "as_of": "2026-12-10T17:00:00.000-0500",
+      "as_of": "2026-12-11T01:28:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8445,9 +8485,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           0.8648
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          0.8638
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8460,16 +8504,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8648,
-      "change": -0.0003,
-      "change_pct": -0.0347,
+      "value": 0.8638,
+      "change": -0.0013,
+      "change_pct": -0.1503,
       "prev_close": 0.8651,
       "day_open": 0.8653,
-      "day_high": 0.8655,
-      "day_low": 0.865,
+      "day_high": 0.8658,
+      "day_low": 0.8632,
       "year_high": 0.87,
       "year_low": 0.76,
-      "as_of": "2026-12-10T17:00:00.000-0500",
+      "as_of": "2026-12-11T01:28:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9511,9 +9555,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           3703.3
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          3672.3
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9526,16 +9574,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3703.3,
-      "change": -98.5,
-      "change_pct": -2.59,
-      "prev_close": 3801.8,
-      "day_open": 3857.7,
-      "day_high": 3867.1,
-      "day_low": 3702.9,
+      "value": 3672.3,
+      "change": -73.5,
+      "change_pct": -1.96,
+      "prev_close": 3745.8,
+      "day_open": 3704.9,
+      "day_high": 3712.6,
+      "day_low": 3662.3,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-10T16:51:39.000-0500",
+      "as_of": "2026-12-11T01:18:23.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10577,9 +10625,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           81.42
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          79.19
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10592,16 +10644,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 81.42,
-      "change": -0.59,
-      "change_pct": -0.72,
-      "prev_close": 82.01,
-      "day_open": 82.36,
-      "day_high": 83.11,
-      "day_low": 81.21,
+      "value": 79.19,
+      "change": -2.72,
+      "change_pct": -3.32,
+      "prev_close": 81.91,
+      "day_open": 81.37,
+      "day_high": 81.39,
+      "day_low": 79.09,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-10T16:51:40.000-0500",
+      "as_of": "2026-12-11T01:18:18.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11491,9 +11543,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           125.57
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          125.57
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:44+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11509,14 +11565,14 @@
       "value": 125.57,
       "change": -7.25,
       "change_pct": -5.46,
-      "prev_close": 132.82,
-      "day_open": 130.74,
-      "day_high": 132.89,
-      "day_low": 125.08,
+      "prev_close": 125.57,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 124.5,
-      "as_of": "2026-12-10T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-10",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12409,9 +12465,13 @@
         [
           "2026-12-10T22:02:24+00:00",
           413.49
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          413.49
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:45+00:00",
+      "fetched_at": "2026-12-11T06:28:35+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12427,14 +12487,14 @@
       "value": 413.49,
       "change": -22.27,
       "change_pct": -5.11,
-      "prev_close": 435.76,
-      "day_open": 428.28,
-      "day_high": 439.19,
-      "day_low": 413.11,
+      "prev_close": 413.49,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-10T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-10",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13327,14 +13387,18 @@
         [
           "2026-12-10T22:02:24+00:00",
           58.67961291805801
+        ],
+        [
+          "2026-12-11T06:29:15+00:00",
+          58.67961291805801
         ]
       ],
       "value": 58.67961291805801,
-      "fetched_at": "2026-12-10T22:01:44+00:00",
-      "as_of": "2026-12-10T16:15:00.000-0500",
-      "prev_close": 60.037999082400695,
-      "change": -1.358386164342683,
-      "change_pct": -2.262544030620226,
+      "fetched_at": "2026-12-11T06:28:34+00:00",
+      "as_of": "2026-12-10",
+      "prev_close": 58.67961291805801,
+      "change": 0.0,
+      "change_pct": 0.0,
       "stale": false
     },
     {
@@ -13500,7 +13564,7 @@
           3.65
         ]
       ],
-      "fetched_at": "2026-12-10T22:01:54+00:00",
+      "fetched_at": "2026-12-11T06:28:44+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "786"
@@ -13682,7 +13746,7 @@
           0.95
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:03+00:00",
+      "fetched_at": "2026-12-11T06:28:53+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "785"
@@ -13772,7 +13836,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:03+00:00",
+      "fetched_at": "2026-12-11T06:28:54+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -13860,7 +13924,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:04+00:00",
+      "fetched_at": "2026-12-11T06:28:55+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13936,7 +14000,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:05+00:00",
+      "fetched_at": "2026-12-11T06:28:56+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -13985,7 +14049,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-10T22:02:04+00:00",
+      "fetched_at": "2026-12-11T06:28:55+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14155,7 +14219,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:15+00:00",
+      "fetched_at": "2026-12-11T06:29:05+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14338,7 +14402,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-10T22:02:24+00:00",
+      "fetched_at": "2026-12-11T06:29:15+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
