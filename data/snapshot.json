@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T06:26:47+00:00",
+  "generated_at": "2026-12-12T10:41:47+00:00",
   "briefing": {
-    "captured_at": "2026-12-12T06:26:50+00:00",
+    "captured_at": "2026-12-12T10:41:48+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -21,6 +21,7 @@
         "sources": [
           "Bloomberg",
           "CNBC",
+          "Guardian",
           "MarketWatch"
         ],
         "corroborated": true,
@@ -36,12 +37,39 @@
             "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
           },
           {
+            "source": "Guardian",
+            "headline": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+            "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis"
+          },
+          {
             "source": "MarketWatch",
             "headline": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
             "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-12T01:02:00+00:00"
+        "published": "2026-12-12T06:00:33+00:00"
+      },
+      {
+        "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "sources": [
+          "BBC",
+          "Guardian"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "BBC",
+            "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+            "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Guardian",
+            "headline": "Ryanair data breach exposes details of half a million passengers",
+            "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
+          }
+        ],
+        "published": "2026-12-12T07:37:42+00:00"
       },
       {
         "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
@@ -71,8 +99,8 @@
         "published": "2026-12-12T00:17:29+00:00"
       },
       {
-        "headline": "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
+        "headline": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
         "sources": [
           "Bloomberg",
           "MarketWatch"
@@ -83,11 +111,6 @@
             "source": "Bloomberg",
             "headline": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
             "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"
-          },
-          {
-            "source": "Bloomberg",
-            "headline": "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws"
           },
           {
             "source": "MarketWatch",
@@ -118,36 +141,14 @@
           }
         ],
         "published": "2026-12-11T22:29:18+00:00"
-      },
-      {
-        "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-        "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-            "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html"
-          }
-        ],
-        "published": "2026-12-11T21:43:24+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Nvidia CEO Jensen Huang's return draws scrutiny over Trump's role as the company's crisis deepens.",
+          "text": "Nvidia crisis deepens: scrutiny over Trump's role in Jensen Huang's return, and whether he survives as CEO",
           "topic_ids": [
-            3
+            4
           ],
           "sources": [
             "CNBC",
@@ -155,20 +156,21 @@
           ]
         },
         {
-          "text": "Netflix outbids Amazon and Fox-Univision for US rights to the 2030 and 2034 World Cups, reportedly $4 billion.",
+          "text": "Netflix outbids Amazon and Fox-Univision for US rights to the 2030 and 2034 World Cups, reportedly $4bn",
           "topic_ids": [
             0
           ],
           "sources": [
             "Bloomberg",
             "CNBC",
+            "Guardian",
             "MarketWatch"
           ]
         },
         {
-          "text": "OpenAI ships GPT-6.3 Astra and holds back its hardware device from a 2026 reveal, Altman says.",
+          "text": "OpenAI launches GPT-6.3 Astra and holds back its hardware device planned for 2026, Altman cites leaks",
           "topic_ids": [
-            1
+            2
           ],
           "sources": [
             "CNBC",
@@ -176,9 +178,9 @@
           ]
         },
         {
-          "text": "Principal Financial stock tumbles on a cyber incident locking employees out of 401(k) plans.",
+          "text": "Principal Financial stock tumbles on a cyber incident locking thousands out of their 401(k) plans",
           "topic_ids": [
-            2
+            3
           ],
           "sources": [
             "Bloomberg",
@@ -186,18 +188,18 @@
           ]
         },
         {
-          "text": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, beyond obesity use.",
+          "text": "Ryanair and Jet2 data breach exposes details of 575,000 passengers",
           "topic_ids": [
-            4
+            1
           ],
           "sources": [
-            "CNBC",
-            "CNBC Finance"
+            "BBC",
+            "Guardian"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-12T06:27:00+00:00"
+      "written_at": "2026-12-12T10:42:00+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1219,7 +1221,7 @@
           4.895
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2253,7 +2255,7 @@
           4.761
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3291,7 +3293,7 @@
           5.28
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3358,7 +3360,7 @@
         ]
       ],
       "value": 1.2179894916111769,
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "as_of": "2026-11-01",
       "prev_close": 1.0155147783251275,
       "change": 0.20247471328604938,
@@ -4332,7 +4334,7 @@
           7066.17
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5334,7 +5336,7 @@
           23587.962
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6352,7 +6354,7 @@
           23.25
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7450,7 +7452,7 @@
           1.0782
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "prev_close": "previous_day_closing",
@@ -8534,7 +8536,7 @@
           0.8629
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "prev_close": "previous_day_closing",
@@ -9614,7 +9616,7 @@
           3753.4
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10696,7 +10698,7 @@
           76.95
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11622,7 +11624,7 @@
           127.53
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12552,7 +12554,7 @@
           427.03
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:07+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -13483,7 +13485,7 @@
         ]
       ],
       "value": 60.43302100006085,
-      "fetched_at": "2026-12-12T06:26:06+00:00",
+      "fetched_at": "2026-12-12T10:41:11+00:00",
       "as_of": "2026-12-11",
       "prev_close": 58.67961291805801,
       "change": 1.753408082002835,
@@ -13653,7 +13655,7 @@
           3.76
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:16+00:00",
+      "fetched_at": "2026-12-12T10:41:19+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "786"
@@ -13835,7 +13837,7 @@
           0.97
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:26+00:00",
+      "fetched_at": "2026-12-12T10:41:27+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "785"
@@ -13925,7 +13927,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:26+00:00",
+      "fetched_at": "2026-12-12T10:41:28+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -14013,7 +14015,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:27+00:00",
+      "fetched_at": "2026-12-12T10:41:28+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14089,7 +14091,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:27+00:00",
+      "fetched_at": "2026-12-12T10:41:28+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14138,7 +14140,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-12T06:26:27+00:00",
+      "fetched_at": "2026-12-12T10:41:28+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14308,7 +14310,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:38+00:00",
+      "fetched_at": "2026-12-12T10:41:36+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14491,7 +14493,7 @@
           1.072873079228263
         ]
       ],
-      "fetched_at": "2026-12-12T06:26:47+00:00",
+      "fetched_at": "2026-12-12T10:41:47+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "845"
