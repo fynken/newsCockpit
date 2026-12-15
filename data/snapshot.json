@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T00:43:22+00:00",
+  "generated_at": "2026-12-15T10:40:53+00:00",
   "briefing": {
-    "captured_at": "2026-12-15T00:43:24+00:00",
+    "captured_at": "2026-12-15T10:40:55+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -20,7 +20,7 @@
         "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
         "sources": [
           "BBC",
-          "Fortune",
+          "Guardian",
           "MarketWatch"
         ],
         "corroborated": true,
@@ -31,9 +31,9 @@
             "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "Fortune",
-            "headline": "Warren Buffett\u2019s will left each Berkshire HQ employee $100,000 and each of his kids $20 million, while giving nearly all the rest to charity",
-            "url": "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/"
+            "source": "Guardian",
+            "headline": "Warren Buffett\u2019s will sets aside millions for his longtime employees",
+            "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
           },
           {
             "source": "MarketWatch",
@@ -41,72 +41,79 @@
             "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-14T23:27:58+00:00"
+        "published": "2026-12-15T10:30:00+00:00"
       },
       {
-        "headline": "What's happening with BP's sell-off in the North Sea?",
-        "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
+        "headline": "US signs trade deals with Vietnam and India at G20",
+        "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
         "sources": [
           "BBC",
-          "Fortune",
+          "Bloomberg",
+          "CNBC"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "BBC",
+            "headline": "US signs trade deals with Vietnam and India at G20",
+            "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Bloomberg",
+            "headline": "Trump Focuses G20 on China After Trade Deals With India, Vietnam",
+            "url": "https://www.bloomberg.com/news/videos/2026-12-15/insight-with-haslinda-amin-12-15-2026-video"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+            "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html"
+          }
+        ],
+        "published": "2026-12-15T08:33:48+00:00"
+      },
+      {
+        "headline": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+        "sources": [
+          "Bloomberg",
           "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "BBC",
-            "headline": "What's happening with BP's sell-off in the North Sea?",
-            "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "BBC",
-            "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "source": "Fortune",
-            "headline": "BP exits its historic U.K. North Sea operations after more than 60 years",
-            "url": "https://fortune.com/2026/12/13/bp-exits-historic-uk-north-sea-60-years/"
+            "source": "Bloomberg",
+            "headline": "AstraZeneca to Buy US Biotech Rhythm for Up to $11.2 Billion",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion"
           },
           {
             "source": "Guardian",
-            "headline": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-            "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
-          },
-          {
-            "source": "Guardian",
-            "headline": "The question for Burnham after BP\u2019s exit: how many barrels do you want from the North Sea? | Nils Pratley",
-            "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea"
+            "headline": "AstraZeneca to buy US obesity drugmaker Rhythm in $11.2bn deal",
+            "url": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
           }
         ],
-        "published": "2026-12-14T20:52:48+00:00"
+        "published": "2026-12-15T08:24:43+00:00"
       },
       {
-        "headline": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
+        "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+        "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
         "sources": [
-          "Bloomberg",
-          "Seeking Alpha"
+          "CNBC",
+          "Fortune"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "Bloomberg",
-            "headline": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes"
+            "source": "CNBC",
+            "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+            "url": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html"
           },
           {
-            "source": "Bloomberg",
-            "headline": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
-            "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains"
-          },
-          {
-            "source": "Seeking Alpha",
-            "headline": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
-            "url": "https://seekingalpha.com/news/4682381-gold-price-extends-retreat-on-strong-dollar-outlook-for-more-fed-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+            "source": "Fortune",
+            "headline": "Principal\u2019s 401(k) customers can finally log in again, 12 days into an outage that hit at least five Fortune 500 companies",
+            "url": "https://fortune.com/2026/12/14/principal-financial-401k-retirement-cybersecurity-outage-amex-darden-fortune-500-companies/"
           }
         ],
-        "published": "2026-12-15T00:01:40+00:00"
+        "published": "2026-12-15T01:03:13+00:00"
       },
       {
         "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -129,65 +136,33 @@
           }
         ],
         "published": "2026-12-14T21:18:33+00:00"
-      },
-      {
-        "headline": "Boeing to cut more than 800 workers in Washington state",
-        "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Boeing to cut more than 800 workers in Washington state",
-            "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "Boeing to cut more than 800 workers in Washington state",
-            "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
-          }
-        ],
-        "published": "2026-12-14T19:25:52+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Gold falls and emerging-market currencies drop as a strong dollar and bets on more Fed rate hikes weigh.",
-          "topic_ids": [
-            2
-          ],
-          "sources": [
-            "Bloomberg",
-            "Seeking Alpha"
-          ]
-        },
-        {
-          "text": "BP agrees a $3.6bn deal to exit the UK North Sea after more than 60 years.",
+          "text": "US signs trade deals with India and Vietnam at G20; Trump calls the $500bn India pact one of the biggest.",
           "topic_ids": [
             1
           ],
           "sources": [
             "BBC",
-            "Fortune",
+            "Bloomberg",
+            "CNBC"
+          ]
+        },
+        {
+          "text": "AstraZeneca buys US obesity drugmaker Rhythm for up to $11.2 billion.",
+          "topic_ids": [
+            2
+          ],
+          "sources": [
+            "Bloomberg",
             "Guardian"
           ]
         },
         {
-          "text": "Stellantis stock falls after the automaker cuts North American production to trim inventories and costs.",
-          "topic_ids": [
-            3
-          ],
-          "sources": [
-            "CNBC",
-            "CNBC Finance"
-          ]
-        },
-        {
-          "text": "Boeing cuts more than 800 workers in Washington state.",
+          "text": "Stellantis cuts North American production to trim inventories and costs; stock falls.",
           "topic_ids": [
             4
           ],
@@ -197,19 +172,29 @@
           ]
         },
         {
-          "text": "Buffett's will leaves 99% of his estate to charity, $20m to each child and $100,000 to each HQ employee.",
+          "text": "Principal's 401(k) logins restored after a 12-day outage that hit Darden, Stanley Black & Decker.",
+          "topic_ids": [
+            3
+          ],
+          "sources": [
+            "CNBC",
+            "Fortune"
+          ]
+        },
+        {
+          "text": "Buffett's will leaves 99% of his estate to charity and millions to longtime employees.",
           "topic_ids": [
             0
           ],
           "sources": [
             "BBC",
-            "Fortune",
+            "Guardian",
             "MarketWatch"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-15T00:43:36+00:00"
+      "written_at": "2026-12-15T10:41:05+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1233,9 +1218,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           4.855
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          4.851
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "fetched_at": "2026-12-15T10:40:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1248,16 +1237,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.855,
-      "change": -0.004,
-      "change_pct": -0.0823,
+      "value": 4.851,
+      "change": -0.008,
+      "change_pct": -0.1646,
       "prev_close": 4.859,
       "day_open": 4.845,
-      "day_high": 4.859,
-      "day_low": 4.845,
+      "day_high": 4.871,
+      "day_low": 4.837,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-14T19:42:32.000-0500",
+      "as_of": "2026-12-15T05:40:08.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2271,9 +2260,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           4.73
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          4.706
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "fetched_at": "2026-12-15T10:40:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2286,16 +2279,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.73,
-      "change": -0.006,
-      "change_pct": 0.0156,
+      "value": 4.706,
+      "change": -0.03,
+      "change_pct": 0.0586,
       "prev_close": 4.736,
       "day_open": 4.719,
       "day_high": 4.734,
-      "day_low": 4.719,
+      "day_low": 4.704,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-14T19:42:27.000-0500",
+      "as_of": "2026-12-15T05:39:33.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3313,9 +3306,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           5.237
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          5.243
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "fetched_at": "2026-12-15T10:40:14+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3328,16 +3325,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.237,
-      "change": -0.005,
-      "change_pct": 0.0625,
+      "value": 5.243,
+      "change": 0.001,
+      "change_pct": -0.0156,
       "prev_close": 5.242,
       "day_open": 5.231,
-      "day_high": 5.239,
-      "day_low": 5.231,
+      "day_high": 5.255,
+      "day_low": 5.222,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-14T19:42:10.000-0500",
+      "as_of": "2026-12-15T05:39:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3381,12 +3378,12 @@
           1.2339894916111769
         ]
       ],
-      "value": 1.1779894916111777,
-      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "value": 1.1739894916111773,
+      "fetched_at": "2026-12-15T10:40:14+00:00",
       "as_of": "2026-11-01",
       "prev_close": 0.9455147783251272,
-      "change": 0.23247471328605052,
-      "change_pct": 24.58710520610299,
+      "change": 0.22847471328605007,
+      "change_pct": 24.16405523462756,
       "stale": false
     },
     {
@@ -4358,9 +4355,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           6984.58
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          6984.58
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4376,13 +4377,13 @@
       "value": 6984.58,
       "change": -81.59,
       "change_pct": -1.15,
-      "prev_close": 7066.17,
+      "prev_close": 6984.58,
       "day_open": 7081.46,
       "day_high": 7126.6,
       "day_low": 6983.69,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-14T16:53:31.000-0500",
+      "as_of": "2026-12-14",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5364,9 +5365,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           23308.749
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          23308.749
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5380,15 +5385,15 @@
         "_symbol": ".IXIC"
       },
       "value": 23308.749,
-      "change": -279.212,
+      "change": -279.213,
       "change_pct": -1.18,
-      "prev_close": 23587.962,
+      "prev_close": 23308.749,
       "day_open": 23623.198,
       "day_high": 23914.218,
       "day_low": 23305.498,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-14T17:15:59.000-0500",
+      "as_of": "2026-12-14",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6386,9 +6391,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           24.61
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          24.07
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6401,16 +6410,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 24.61,
-      "change": 1.36,
-      "change_pct": 5.85,
-      "prev_close": 23.25,
-      "day_open": 22.55,
-      "day_high": 25.3,
-      "day_low": 21.97,
+      "value": 24.07,
+      "change": -0.54,
+      "change_pct": -2.19,
+      "prev_close": 24.61,
+      "day_open": 23.74,
+      "day_high": 24.07,
+      "day_low": 23.56,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-14T16:15:01.000-0500",
+      "as_of": "2026-12-15T05:40:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7488,9 +7497,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           1.0738
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          1.0745
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7503,16 +7516,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0738,
-      "change": -0.0003,
-      "change_pct": -0.0279,
+      "value": 1.0745,
+      "change": 0.0004,
+      "change_pct": 0.0372,
       "prev_close": 1.0741,
       "day_open": 1.0742,
-      "day_high": 1.0745,
-      "day_low": 1.0738,
+      "day_high": 1.0746,
+      "day_low": 1.0722,
       "year_high": 1.21,
       "year_low": 1.07,
-      "as_of": "2026-12-14T19:42:00.000-0500",
+      "as_of": "2026-12-15T05:40:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8578,9 +8591,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           0.867
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          0.8673
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8593,16 +8610,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.867,
-      "change": 0.0005,
-      "change_pct": 0.0577,
+      "value": 0.8673,
+      "change": 0.0008,
+      "change_pct": 0.0923,
       "prev_close": 0.8665,
       "day_open": 0.8664,
-      "day_high": 0.8673,
-      "day_low": 0.8665,
+      "day_high": 0.8687,
+      "day_low": 0.8661,
       "year_high": 0.87,
       "year_low": 0.76,
-      "as_of": "2026-12-14T19:42:00.000-0500",
+      "as_of": "2026-12-15T05:40:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9664,9 +9681,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           3701.4
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          3723.3
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9679,16 +9700,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3701.4,
-      "change": 11.8,
-      "change_pct": 0.32,
+      "value": 3723.3,
+      "change": 33.7,
+      "change_pct": 0.91,
       "prev_close": 3689.6,
       "day_open": 3686.1,
-      "day_high": 3705.5,
+      "day_high": 3733.4,
       "day_low": 3673.3,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-14T19:32:21.000-0500",
+      "as_of": "2026-12-15T05:30:06.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10750,9 +10771,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           77.41
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          76.61
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10765,16 +10790,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 77.41,
-      "change": -0.11,
-      "change_pct": -0.14,
+      "value": 76.61,
+      "change": -0.91,
+      "change_pct": -1.17,
       "prev_close": 77.52,
       "day_open": 77.4,
-      "day_high": 77.48,
-      "day_low": 77.16,
+      "day_high": 78.05,
+      "day_low": 76.5,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-14T19:32:12.000-0500",
+      "as_of": "2026-12-15T05:30:05.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11680,9 +11705,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           123.62
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          123.62
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11698,14 +11727,14 @@
       "value": 123.62,
       "change": -3.91,
       "change_pct": -3.07,
-      "prev_close": 127.53,
-      "day_open": 127.31,
-      "day_high": 129.67,
-      "day_low": 123.54,
+      "prev_close": 123.62,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 243.37,
       "year_low": 123.54,
-      "as_of": "2026-12-14T16:00:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-14",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12614,9 +12643,13 @@
         [
           "2026-12-15T00:43:22+00:00",
           414.88
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          414.88
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:41+00:00",
+      "fetched_at": "2026-12-15T10:40:15+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12632,14 +12665,14 @@
       "value": 414.88,
       "change": -12.15,
       "change_pct": -2.85,
-      "prev_close": 427.03,
-      "day_open": 426.03,
-      "day_high": 435.69,
-      "day_low": 414.64,
+      "prev_close": 414.88,
+      "day_open": 0.0,
+      "day_high": 0.0,
+      "day_low": 0.0,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-14T16:15:00.000-0500",
-      "market_status": "POST_MKT",
+      "as_of": "2026-12-14",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13548,14 +13581,18 @@
         [
           "2026-12-15T00:43:22+00:00",
           59.3994198649024
+        ],
+        [
+          "2026-12-15T10:40:53+00:00",
+          59.3994198649024
         ]
       ],
       "value": 59.3994198649024,
-      "fetched_at": "2026-12-15T00:42:40+00:00",
-      "as_of": "2026-12-14T16:15:00.000-0500",
-      "prev_close": 60.43302100006085,
-      "change": -1.0336011351584489,
-      "change_pct": -1.7103251137443685,
+      "fetched_at": "2026-12-15T10:40:15+00:00",
+      "as_of": "2026-12-14",
+      "prev_close": 59.3994198649024,
+      "change": 0.0,
+      "change_pct": 0.0,
       "stale": false
     },
     {
@@ -13721,7 +13758,7 @@
           3.8
         ]
       ],
-      "fetched_at": "2026-12-15T00:42:51+00:00",
+      "fetched_at": "2026-12-15T10:40:24+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -13903,7 +13940,7 @@
           0.99
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:01+00:00",
+      "fetched_at": "2026-12-15T10:40:33+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "783"
@@ -13993,7 +14030,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:01+00:00",
+      "fetched_at": "2026-12-15T10:40:34+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -14081,7 +14118,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:05+00:00",
+      "fetched_at": "2026-12-15T10:40:34+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14157,7 +14194,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:05+00:00",
+      "fetched_at": "2026-12-15T10:40:35+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14206,7 +14243,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-15T00:43:05+00:00",
+      "fetched_at": "2026-12-15T10:40:34+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14376,7 +14413,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:14+00:00",
+      "fetched_at": "2026-12-15T10:40:44+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14559,7 +14596,7 @@
           1.06989787224991
         ]
       ],
-      "fetched_at": "2026-12-15T00:43:22+00:00",
+      "fetched_at": "2026-12-15T10:40:53+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "846"
