@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T10:41:47+00:00",
+  "generated_at": "2026-12-15T00:43:22+00:00",
   "briefing": {
-    "captured_at": "2026-12-12T10:41:48+00:00",
+    "captured_at": "2026-12-15T00:43:24+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -16,190 +16,200 @@
     "feeds_configured": 14,
     "stories": [
       {
-        "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-        "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
+        "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+        "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
         "sources": [
-          "Bloomberg",
-          "CNBC",
-          "Guardian",
+          "BBC",
+          "Fortune",
           "MarketWatch"
         ],
         "corroborated": true,
         "variants": [
           {
-            "source": "Bloomberg",
-            "headline": "Netflix Rallies on Reported $4 Billion World Cup Broadcast Rights Deal | Closing Bell",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-11/netflix-jumps-on-world-cup-rights-deal-closing-bell-video"
+            "source": "BBC",
+            "headline": "Billionaire Warren Buffett leaves millions for longtime employees",
+            "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "source": "CNBC",
-            "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-            "url": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html"
-          },
-          {
-            "source": "Guardian",
-            "headline": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
-            "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis"
+            "source": "Fortune",
+            "headline": "Warren Buffett\u2019s will left each Berkshire HQ employee $100,000 and each of his kids $20 million, while giving nearly all the rest to charity",
+            "url": "https://fortune.com/2026/12/14/warren-buffett-will-billionaire-kids-charity-employees/"
           },
           {
             "source": "MarketWatch",
-            "headline": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
-            "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories"
+            "headline": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
+            "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-12T06:00:33+00:00"
+        "published": "2026-12-14T23:27:58+00:00"
       },
       {
-        "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-        "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+        "headline": "What's happening with BP's sell-off in the North Sea?",
+        "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss",
         "sources": [
           "BBC",
+          "Fortune",
           "Guardian"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "BBC",
-            "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-            "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+            "headline": "What's happening with BP's sell-off in the North Sea?",
+            "url": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "BBC",
+            "headline": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+            "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "source": "Fortune",
+            "headline": "BP exits its historic U.K. North Sea operations after more than 60 years",
+            "url": "https://fortune.com/2026/12/13/bp-exits-historic-uk-north-sea-60-years/"
           },
           {
             "source": "Guardian",
-            "headline": "Ryanair data breach exposes details of half a million passengers",
-            "url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers"
-          }
-        ],
-        "published": "2026-12-12T07:37:42+00:00"
-      },
-      {
-        "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-        "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-        "sources": [
-          "CNBC",
-          "Fortune"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-            "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html"
+            "headline": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
+            "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
           },
           {
-            "source": "Fortune",
-            "headline": "Exclusive: OpenAI will not reveal hardware device in 2026 as planned. CEO Sam Altman says leaks \u2018could start to happen\u2019",
-            "url": "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/"
-          },
-          {
-            "source": "Fortune",
-            "headline": "OpenAI launches a new flagship model, GPT-6.3 Astra: \u2018Clearly, there was stuff people didn\u2019t like about 6.2,\u2019 CEO Sam Altman says",
-            "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+            "source": "Guardian",
+            "headline": "The question for Burnham after BP\u2019s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+            "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea"
           }
         ],
-        "published": "2026-12-12T00:17:29+00:00"
+        "published": "2026-12-14T20:52:48+00:00"
       },
       {
-        "headline": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
-        "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+        "headline": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains",
         "sources": [
           "Bloomberg",
-          "MarketWatch"
+          "Seeking Alpha"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "Bloomberg",
-            "headline": "Wall Street Week | Why Law Firms Fail, Beef Economics, Resilient Holiday Spending",
-            "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video"
+            "headline": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-15/gold-holds-drop-on-buoyant-dollar-and-bets-for-more-rate-hikes"
           },
           {
-            "source": "MarketWatch",
-            "headline": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-            "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories"
+            "source": "Bloomberg",
+            "headline": "Emerging-Market Currencies Drop as Fed Rate Path Boosts Dollar",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-14/emerging-market-stocks-rebound-on-tech-rally-won-leads-fx-gains"
+          },
+          {
+            "source": "Seeking Alpha",
+            "headline": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes",
+            "url": "https://seekingalpha.com/news/4682381-gold-price-extends-retreat-on-strong-dollar-outlook-for-more-fed-rate-hikes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
           }
         ],
-        "published": "2026-12-12T00:12:49+00:00"
+        "published": "2026-12-15T00:01:40+00:00"
       },
       {
-        "headline": "Can Jensen Huang survive as Nvidia CEO?",
-        "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
+        "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+        "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
         "sources": [
           "CNBC",
-          "NPR"
+          "CNBC Finance"
         ],
         "corroborated": true,
         "variants": [
           {
             "source": "CNBC",
-            "headline": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-            "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+            "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+            "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
           },
           {
-            "source": "NPR",
-            "headline": "Can Jensen Huang survive as Nvidia CEO?",
-            "url": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo"
+            "source": "CNBC Finance",
+            "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+            "url": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html"
           }
         ],
-        "published": "2026-12-11T22:29:18+00:00"
+        "published": "2026-12-14T21:18:33+00:00"
+      },
+      {
+        "headline": "Boeing to cut more than 800 workers in Washington state",
+        "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+        "sources": [
+          "CNBC",
+          "CNBC Finance"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "CNBC",
+            "headline": "Boeing to cut more than 800 workers in Washington state",
+            "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+          },
+          {
+            "source": "CNBC Finance",
+            "headline": "Boeing to cut more than 800 workers in Washington state",
+            "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html"
+          }
+        ],
+        "published": "2026-12-14T19:25:52+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Nvidia crisis deepens: scrutiny over Trump's role in Jensen Huang's return, and whether he survives as CEO",
-          "topic_ids": [
-            4
-          ],
-          "sources": [
-            "CNBC",
-            "NPR"
-          ]
-        },
-        {
-          "text": "Netflix outbids Amazon and Fox-Univision for US rights to the 2030 and 2034 World Cups, reportedly $4bn",
-          "topic_ids": [
-            0
-          ],
-          "sources": [
-            "Bloomberg",
-            "CNBC",
-            "Guardian",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "OpenAI launches GPT-6.3 Astra and holds back its hardware device planned for 2026, Altman cites leaks",
+          "text": "Gold falls and emerging-market currencies drop as a strong dollar and bets on more Fed rate hikes weigh.",
           "topic_ids": [
             2
           ],
           "sources": [
-            "CNBC",
-            "Fortune"
-          ]
-        },
-        {
-          "text": "Principal Financial stock tumbles on a cyber incident locking thousands out of their 401(k) plans",
-          "topic_ids": [
-            3
-          ],
-          "sources": [
             "Bloomberg",
-            "MarketWatch"
+            "Seeking Alpha"
           ]
         },
         {
-          "text": "Ryanair and Jet2 data breach exposes details of 575,000 passengers",
+          "text": "BP agrees a $3.6bn deal to exit the UK North Sea after more than 60 years.",
           "topic_ids": [
             1
           ],
           "sources": [
             "BBC",
+            "Fortune",
             "Guardian"
+          ]
+        },
+        {
+          "text": "Stellantis stock falls after the automaker cuts North American production to trim inventories and costs.",
+          "topic_ids": [
+            3
+          ],
+          "sources": [
+            "CNBC",
+            "CNBC Finance"
+          ]
+        },
+        {
+          "text": "Boeing cuts more than 800 workers in Washington state.",
+          "topic_ids": [
+            4
+          ],
+          "sources": [
+            "CNBC",
+            "CNBC Finance"
+          ]
+        },
+        {
+          "text": "Buffett's will leaves 99% of his estate to charity, $20m to each child and $100,000 to each HQ employee.",
+          "topic_ids": [
+            0
+          ],
+          "sources": [
+            "BBC",
+            "Fortune",
+            "MarketWatch"
           ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-12T10:42:00+00:00"
+      "written_at": "2026-12-15T00:43:36+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1219,9 +1229,13 @@
         [
           "2026-12-11T22:57:53+00:00",
           4.895
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          4.855
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:40+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1234,16 +1248,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.895,
-      "change": -0.034,
-      "change_pct": -0.6898,
-      "prev_close": 4.929,
-      "day_open": 4.899,
-      "day_high": 4.917,
-      "day_low": 4.853,
+      "value": 4.855,
+      "change": -0.004,
+      "change_pct": -0.0823,
+      "prev_close": 4.859,
+      "day_open": 4.845,
+      "day_high": 4.859,
+      "day_low": 4.845,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-11T17:05:00.000-0500",
+      "as_of": "2026-12-14T19:42:32.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2253,9 +2267,13 @@
         [
           "2026-12-11T22:57:53+00:00",
           4.761
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          4.73
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:40+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2268,16 +2286,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.761,
-      "change": -0.01,
-      "change_pct": 0.0234,
-      "prev_close": 4.771,
-      "day_open": 4.748,
-      "day_high": 4.767,
-      "day_low": 4.691,
+      "value": 4.73,
+      "change": -0.006,
+      "change_pct": 0.0156,
+      "prev_close": 4.736,
+      "day_open": 4.719,
+      "day_high": 4.734,
+      "day_low": 4.719,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-11T17:05:00.000-0500",
+      "as_of": "2026-12-14T19:42:27.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3291,9 +3309,13 @@
         [
           "2026-12-11T22:57:53+00:00",
           5.28
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          5.237
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:40+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3306,16 +3328,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.28,
-      "change": -0.024,
-      "change_pct": 0.3633,
-      "prev_close": 5.304,
-      "day_open": 5.274,
-      "day_high": 5.302,
-      "day_low": 5.248,
+      "value": 5.237,
+      "change": -0.005,
+      "change_pct": 0.0625,
+      "prev_close": 5.242,
+      "day_open": 5.231,
+      "day_high": 5.239,
+      "day_low": 5.231,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-11T17:05:00.000-0500",
+      "as_of": "2026-12-14T19:42:10.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3359,12 +3381,12 @@
           1.2339894916111769
         ]
       ],
-      "value": 1.2179894916111769,
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "value": 1.1779894916111777,
+      "fetched_at": "2026-12-15T00:42:40+00:00",
       "as_of": "2026-11-01",
-      "prev_close": 1.0155147783251275,
-      "change": 0.20247471328604938,
-      "change_pct": 19.938135574943352,
+      "prev_close": 0.9455147783251272,
+      "change": 0.23247471328605052,
+      "change_pct": 24.58710520610299,
       "stale": false
     },
     {
@@ -4332,9 +4354,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           7066.17
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          6984.58
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:40+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4347,16 +4373,16 @@
         "year_low": "yrloprice",
         "_symbol": ".SPX"
       },
-      "value": 7066.17,
-      "change": 19.6,
-      "change_pct": 0.28,
-      "prev_close": 7046.57,
-      "day_open": 7035.73,
-      "day_high": 7124.74,
-      "day_low": 7029.13,
+      "value": 6984.58,
+      "change": -81.59,
+      "change_pct": -1.15,
+      "prev_close": 7066.17,
+      "day_open": 7081.46,
+      "day_high": 7126.6,
+      "day_low": 6983.69,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14T16:53:31.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5334,9 +5360,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           23587.962
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          23308.749
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5349,16 +5379,16 @@
         "year_low": "yrloprice",
         "_symbol": ".IXIC"
       },
-      "value": 23587.962,
-      "change": 253.622,
-      "change_pct": 1.09,
-      "prev_close": 23334.339,
-      "day_open": 23358.511,
-      "day_high": 23717.384,
-      "day_low": 23278.072,
+      "value": 23308.749,
+      "change": -279.212,
+      "change_pct": -1.18,
+      "prev_close": 23587.962,
+      "day_open": 23623.198,
+      "day_high": 23914.218,
+      "day_low": 23305.498,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14T17:15:59.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6352,9 +6382,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           23.25
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          24.61
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6367,16 +6401,16 @@
         "year_low": "yrloprice",
         "_symbol": ".VIX"
       },
-      "value": 23.25,
-      "change": -2.98,
-      "change_pct": -11.36,
-      "prev_close": 26.23,
-      "day_open": 27.37,
-      "day_high": 27.95,
-      "day_low": 22.68,
+      "value": 24.61,
+      "change": 1.36,
+      "change_pct": 5.85,
+      "prev_close": 23.25,
+      "day_open": 22.55,
+      "day_high": 25.3,
+      "day_low": 21.97,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14T16:15:01.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7450,11 +7484,17 @@
         [
           "2026-12-11T22:57:53+00:00",
           1.0782
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          1.0738
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
+        "change": "change",
+        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -7463,16 +7503,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0782,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "prev_close": 1.0782,
-      "day_open": 0.0,
-      "day_high": 0.0,
-      "day_low": 0.0,
+      "value": 1.0738,
+      "change": -0.0003,
+      "change_pct": -0.0279,
+      "prev_close": 1.0741,
+      "day_open": 1.0742,
+      "day_high": 1.0745,
+      "day_low": 1.0738,
       "year_high": 1.21,
-      "year_low": 1.08,
-      "as_of": "2026-12-11T16:59:00.000-0500",
+      "year_low": 1.07,
+      "as_of": "2026-12-14T19:42:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8534,11 +8574,17 @@
         [
           "2026-12-12T06:26:47+00:00",
           0.8629
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          0.867
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
+        "change": "change",
+        "change_pct": "change_pct",
         "prev_close": "previous_day_closing",
         "day_open": "open",
         "day_high": "high",
@@ -8547,16 +8593,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8629,
-      "change": 0.0,
-      "change_pct": 0.0,
-      "prev_close": 0.8629,
-      "day_open": 0.8629,
-      "day_high": 0.8629,
-      "day_low": 0.8632,
+      "value": 0.867,
+      "change": 0.0005,
+      "change_pct": 0.0577,
+      "prev_close": 0.8665,
+      "day_open": 0.8664,
+      "day_high": 0.8673,
+      "day_low": 0.8665,
       "year_high": 0.87,
       "year_low": 0.76,
-      "as_of": "2026-12-11T18:06:00.000-0500",
+      "as_of": "2026-12-14T19:42:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9614,9 +9660,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           3753.4
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          3701.4
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9629,16 +9679,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3753.4,
-      "change": 7.6,
-      "change_pct": 0.2,
-      "prev_close": 3745.8,
-      "day_open": 3704.9,
-      "day_high": 3763.1,
-      "day_low": 3662.3,
+      "value": 3701.4,
+      "change": 11.8,
+      "change_pct": 0.32,
+      "prev_close": 3689.6,
+      "day_open": 3686.1,
+      "day_high": 3705.5,
+      "day_low": 3673.3,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-12T18:40:58.000-0500",
+      "as_of": "2026-12-14T19:32:21.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10696,9 +10746,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           76.95
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          77.41
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10711,16 +10765,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 76.95,
-      "change": -4.96,
-      "change_pct": -6.06,
-      "prev_close": 81.91,
-      "day_open": 81.37,
-      "day_high": 81.39,
-      "day_low": 75.68,
+      "value": 77.41,
+      "change": -0.11,
+      "change_pct": -0.14,
+      "prev_close": 77.52,
+      "day_open": 77.4,
+      "day_high": 77.48,
+      "day_low": 77.16,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-12T18:40:58.000-0500",
+      "as_of": "2026-12-14T19:32:12.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11622,9 +11676,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           127.53
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          123.62
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11637,16 +11695,16 @@
         "year_low": "yrloprice",
         "_symbol": "NVDA"
       },
-      "value": 127.53,
-      "change": 1.96,
-      "change_pct": 1.56,
-      "prev_close": 125.57,
-      "day_open": 125.35,
-      "day_high": 128.92,
-      "day_low": 123.88,
+      "value": 123.62,
+      "change": -3.91,
+      "change_pct": -3.07,
+      "prev_close": 127.53,
+      "day_open": 127.31,
+      "day_high": 129.67,
+      "day_low": 123.54,
       "year_high": 243.37,
-      "year_low": 123.88,
-      "as_of": "2026-12-11",
+      "year_low": 123.54,
+      "as_of": "2026-12-14T16:00:00.000-0500",
       "market_status": "POST_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
@@ -12552,9 +12610,13 @@
         [
           "2026-12-12T06:26:47+00:00",
           427.03
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          414.88
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:11+00:00",
+      "fetched_at": "2026-12-15T00:42:41+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12567,16 +12629,16 @@
         "year_low": "yrloprice",
         "_symbol": "SMH"
       },
-      "value": 427.03,
-      "change": 13.54,
-      "change_pct": 3.27,
-      "prev_close": 413.49,
-      "day_open": 416.96,
-      "day_high": 430.0,
-      "day_low": 413.06,
+      "value": 414.88,
+      "change": -12.15,
+      "change_pct": -2.85,
+      "prev_close": 427.03,
+      "day_open": 426.03,
+      "day_high": 435.69,
+      "day_low": 414.64,
       "year_high": 671.83,
       "year_low": 338.06,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-14T16:15:00.000-0500",
       "market_status": "POST_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
@@ -13482,14 +13544,18 @@
         [
           "2026-12-12T06:26:47+00:00",
           60.43302100006085
+        ],
+        [
+          "2026-12-15T00:43:22+00:00",
+          59.3994198649024
         ]
       ],
-      "value": 60.43302100006085,
-      "fetched_at": "2026-12-12T10:41:11+00:00",
-      "as_of": "2026-12-11",
-      "prev_close": 58.67961291805801,
-      "change": 1.753408082002835,
-      "change_pct": 2.9881043769858318,
+      "value": 59.3994198649024,
+      "fetched_at": "2026-12-15T00:42:40+00:00",
+      "as_of": "2026-12-14T16:15:00.000-0500",
+      "prev_close": 60.43302100006085,
+      "change": -1.0336011351584489,
+      "change_pct": -1.7103251137443685,
       "stale": false
     },
     {
@@ -13510,10 +13576,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2026-10-22",
-          3.4
-        ],
         [
           "2026-10-23",
           3.38
@@ -13653,23 +13715,27 @@
         [
           "2026-12-10",
           3.76
+        ],
+        [
+          "2026-12-11",
+          3.8
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:19+00:00",
+      "fetched_at": "2026-12-15T00:42:51+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
-        "_observations": "786"
+        "_observations": "784"
       },
-      "value": 3.76,
-      "change": 0.10999999999999988,
-      "change_pct": 3.013698630136983,
-      "prev_close": 3.65,
+      "value": 3.8,
+      "change": 0.040000000000000036,
+      "change_pct": 1.0638297872340436,
+      "prev_close": 3.76,
       "day_open": null,
       "day_high": null,
       "day_low": null,
-      "year_high": 3.77,
+      "year_high": 3.8,
       "year_low": 3.14,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "market_status": "",
       "instrument_name": "BAMLH0A0HYM2",
       "stale": false
@@ -13692,10 +13758,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2026-10-22",
-          0.89
-        ],
         [
           "2026-10-23",
           0.91
@@ -13835,23 +13897,27 @@
         [
           "2026-12-10",
           0.97
+        ],
+        [
+          "2026-12-11",
+          0.99
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:27+00:00",
+      "fetched_at": "2026-12-15T00:43:01+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
-        "_observations": "785"
+        "_observations": "783"
       },
-      "value": 0.97,
+      "value": 0.99,
       "change": 0.020000000000000018,
-      "change_pct": 2.105263157894739,
-      "prev_close": 0.95,
+      "change_pct": 2.061855670103095,
+      "prev_close": 0.97,
       "day_open": null,
       "day_high": null,
       "day_low": null,
       "year_high": 0.99,
       "year_low": 0.86,
-      "as_of": "2026-12-10",
+      "as_of": "2026-12-11",
       "market_status": "",
       "instrument_name": "BAMLC0A0CM",
       "stale": false
@@ -13927,7 +13993,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:28+00:00",
+      "fetched_at": "2026-12-15T00:43:01+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -14015,7 +14081,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:28+00:00",
+      "fetched_at": "2026-12-15T00:43:05+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14091,7 +14157,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:28+00:00",
+      "fetched_at": "2026-12-15T00:43:05+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14140,7 +14206,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-12T10:41:28+00:00",
+      "fetched_at": "2026-12-15T00:43:05+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14310,7 +14376,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:36+00:00",
+      "fetched_at": "2026-12-15T00:43:14+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14348,10 +14414,6 @@
       "error": null,
       "source_note": "",
       "series": [
-        [
-          "2023-11-01",
-          1.214344210291096
-        ],
         [
           "2023-12-01",
           1.238541063446212
@@ -14490,24 +14552,28 @@
         ],
         [
           "2026-10-01",
-          1.072873079228263
+          1.0726824232483712
+        ],
+        [
+          "2026-11-01",
+          1.06989787224991
         ]
       ],
-      "fetched_at": "2026-12-12T10:41:47+00:00",
+      "fetched_at": "2026-12-15T00:43:22+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
-        "_observations": "845"
+        "_observations": "846"
       },
-      "value": 1.072873079228263,
-      "change": 0.008069364879418117,
-      "change_pct": 0.7578265149415583,
-      "prev_close": 1.064803714348845,
+      "value": 1.06989787224991,
+      "change": -0.0027845509984611994,
+      "change_pct": -0.2595876410493265,
+      "prev_close": 1.0726824232483712,
       "day_open": null,
       "day_high": null,
       "day_low": null,
       "year_high": 1.268655921153098,
       "year_low": 1.064803714348845,
-      "as_of": "2026-10-01",
+      "as_of": "2026-11-01",
       "market_status": "",
       "instrument_name": "TRESEGJPM052N",
       "stale": false
