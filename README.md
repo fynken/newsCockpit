@@ -1,5 +1,18 @@
 # Finance Cockpit
 
+> **Retired on 2026-12-16.** The board no longer updates. The scheduled
+> refresh is disabled, GitHub Pages is switched off, and the
+> `ANTHROPIC_API_KEY` secret has been removed, so nothing here fetches,
+> builds, publishes or spends. The repository is archived and private; the
+> code, the configuration and `data/history.csv` — every reading the board
+> ever took — are preserved exactly as they were.
+>
+> To bring it back: unarchive the repository, re-enable the **Refresh
+> cockpit** workflow under Actions, switch Pages back on with "GitHub
+> Actions" as the source, and add an `ANTHROPIC_API_KEY` secret if you want
+> the written briefing rather than published headlines. Everything below
+> still describes how it works.
+
 A pinnable finance dashboard. You list the instruments you care about in
 `sources.toml`; a script fetches them and bakes a single self-contained HTML
 page; that page is published as an Artifact at a stable URL you can bookmark.
