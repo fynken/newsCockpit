@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T01:59:10+00:00",
+  "generated_at": "2026-12-16T06:25:12+00:00",
   "briefing": {
-    "captured_at": "2026-12-16T01:59:12+00:00",
+    "captured_at": "2026-12-16T06:25:15+00:00",
     "sources_read": [
       "Bloomberg",
       "MarketWatch",
@@ -32,11 +32,6 @@
           },
           {
             "source": "Fortune",
-            "headline": "One in every 11 Coke cans goes back to Berkshire. Today, Coke cut it a $212 million check\u2014a week after appointing Warren Buffett\u2019s son to its board",
-            "url": "https://fortune.com/2026/12/15/coke-coca-cola-warren-buffett-son-howard-dividends-profit/"
-          },
-          {
-            "source": "Fortune",
             "headline": "Warren Buffett\u2019s secretary started when she was 17. He left her $3 million in his will, even more than his CFO",
             "url": "https://fortune.com/2026/12/15/warren-buffett-secretary-debbie-bosanek-3-million-inheritance/"
           },
@@ -51,7 +46,56 @@
             "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories"
           }
         ],
-        "published": "2026-12-15T23:45:00+00:00"
+        "published": "2026-12-16T02:00:00+00:00"
+      },
+      {
+        "headline": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+        "sources": [
+          "Bloomberg",
+          "Seeking Alpha"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "Bloomberg",
+            "headline": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+            "url": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund"
+          },
+          {
+            "source": "Seeking Alpha",
+            "headline": "Taiwan stocks reverse early losses, TSMC shares rise on report of Stabilization Fund buying",
+            "url": "https://seekingalpha.com/news/4683119-taiwan-stocks-reverse-early-losses-tsmc-shares-rise-on-report-of-stabilization-fund-buying?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news"
+          }
+        ],
+        "published": "2026-12-16T06:20:10+00:00"
+      },
+      {
+        "headline": "Trump Warns Against Pushing Nvidia\u2019s Huang to China",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+        "sources": [
+          "Bloomberg",
+          "CNBC"
+        ],
+        "corroborated": true,
+        "variants": [
+          {
+            "source": "Bloomberg",
+            "headline": "Trump Warns Against Pushing Nvidia\u2019s Huang to China",
+            "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
+            "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+          },
+          {
+            "source": "CNBC",
+            "headline": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+            "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
+          }
+        ],
+        "published": "2026-12-16T05:35:09+00:00"
       },
       {
         "headline": "Principal Financial\u2019s 401(k) plans are back online following cybersecurity outage",
@@ -101,61 +145,47 @@
           }
         ],
         "published": "2026-12-15T21:08:00+00:00"
-      },
-      {
-        "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-        "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-            "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-            "url": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html"
-          }
-        ],
-        "published": "2026-12-15T16:54:45+00:00"
-      },
-      {
-        "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-        "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-        "sources": [
-          "CNBC",
-          "CNBC Finance"
-        ],
-        "corroborated": true,
-        "variants": [
-          {
-            "source": "CNBC",
-            "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-            "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
-          },
-          {
-            "source": "CNBC Finance",
-            "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-            "url": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html"
-          }
-        ],
-        "published": "2026-12-15T16:13:49+00:00"
       }
     ],
     "synthesis": {
       "lines": [
         {
-          "text": "Pfizer guides 2027 below views, flagging a $5 billion hit from patent expirations.",
+          "text": "Nvidia's Huang faces allegations over affairs with foreign nationals; Trump says he raised it with Xi.",
           "topic_ids": [
             2
           ],
           "sources": [
+            "Bloomberg",
+            "CNBC"
+          ]
+        },
+        {
+          "text": "Taiwan stocks reverse early losses and TSMC rises on reported Stabilization Fund buying.",
+          "topic_ids": [
+            1
+          ],
+          "sources": [
+            "Bloomberg",
+            "Seeking Alpha"
+          ]
+        },
+        {
+          "text": "Pfizer guides 2027 soft, flagging a $5 billion hit from patent expirations.",
+          "topic_ids": [
+            4
+          ],
+          "sources": [
             "CNBC Finance",
+            "MarketWatch"
+          ]
+        },
+        {
+          "text": "Principal's 401(k) accounts are back online after a nearly two-week cybersecurity outage.",
+          "topic_ids": [
+            3
+          ],
+          "sources": [
+            "CNBC",
             "MarketWatch"
           ]
         },
@@ -169,40 +199,10 @@
             "Fortune",
             "MarketWatch"
           ]
-        },
-        {
-          "text": "Principal 401(k) accounts are transacting again after a nearly two-week cybersecurity outage.",
-          "topic_ids": [
-            1
-          ],
-          "sources": [
-            "CNBC",
-            "MarketWatch"
-          ]
-        },
-        {
-          "text": "GM promotes product chief Anderson and president Reuss, fueling Barra succession talk.",
-          "topic_ids": [
-            3
-          ],
-          "sources": [
-            "CNBC",
-            "CNBC Finance"
-          ]
-        },
-        {
-          "text": "Airbus expands in North Carolina to lift U.S. fuselage production.",
-          "topic_ids": [
-            4
-          ],
-          "sources": [
-            "CNBC",
-            "CNBC Finance"
-          ]
         }
       ],
       "model": "claude-opus-5",
-      "written_at": "2026-12-16T01:59:23+00:00"
+      "written_at": "2026-12-16T06:25:28+00:00"
     }
   },
   "title": "Finance Cockpit",
@@ -1238,9 +1238,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           4.835
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          4.841
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:28+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -1253,16 +1257,16 @@
         "year_low": "yrloprice",
         "_symbol": "US10Y"
       },
-      "value": 4.835,
-      "change": -0.004,
-      "change_pct": -0.0827,
+      "value": 4.841,
+      "change": 0.002,
+      "change_pct": 0.0413,
       "prev_close": 4.839,
       "day_open": 4.823,
-      "day_high": 4.837,
+      "day_high": 4.859,
       "day_low": 4.819,
       "year_high": 5.37,
       "year_low": 3.93,
-      "as_of": "2026-12-15T20:58:23.000-0500",
+      "as_of": "2026-12-16T01:21:08.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 10 Year Treasury",
       "stale": false
@@ -2288,9 +2292,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           4.677
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          4.689
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:28+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -2303,16 +2311,16 @@
         "year_low": "yrloprice",
         "_symbol": "US2Y"
       },
-      "value": 4.677,
-      "change": -0.014,
-      "change_pct": 0.0313,
+      "value": 4.689,
+      "change": -0.002,
+      "change_pct": 0.0039,
       "prev_close": 4.691,
       "day_open": 4.668,
-      "day_high": 4.677,
+      "day_high": 4.702,
       "day_low": 4.666,
       "year_high": 5.03,
       "year_low": 3.37,
-      "as_of": "2026-12-15T20:57:18.000-0500",
+      "as_of": "2026-12-16T01:21:02.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 2 Year Treasury",
       "stale": false
@@ -3342,9 +3350,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           5.238
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          5.24
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:28+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -3357,16 +3369,16 @@
         "year_low": "yrloprice",
         "_symbol": "US30Y"
       },
-      "value": 5.238,
-      "change": -0.005,
-      "change_pct": 0.0625,
+      "value": 5.24,
+      "change": -0.003,
+      "change_pct": 0.0313,
       "prev_close": 5.243,
       "day_open": 5.226,
-      "day_high": 5.239,
+      "day_high": 5.257,
       "day_low": 5.22,
       "year_high": 5.73,
       "year_low": 4.6,
-      "as_of": "2026-12-15T20:58:23.000-0500",
+      "as_of": "2026-12-16T01:24:26.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "U.S. 30 Year Treasury",
       "stale": false
@@ -3410,12 +3422,12 @@
           1.2339894916111769
         ]
       ],
-      "value": 1.1579894916111773,
-      "fetched_at": "2026-12-16T01:58:28+00:00",
+      "value": 1.1639894916111775,
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "as_of": "2026-11-01",
       "prev_close": 0.9255147783251276,
-      "change": 0.23247471328604963,
-      "change_pct": 25.11842260441818,
+      "change": 0.23847471328604986,
+      "change_pct": 25.766710469778708,
       "stale": false
     },
     {
@@ -4399,9 +4411,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           6893.46
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          6893.46
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -4417,13 +4433,13 @@
       "value": 6893.46,
       "change": -91.12,
       "change_pct": -1.3,
-      "prev_close": 6984.58,
+      "prev_close": 6893.46,
       "day_open": 7019.08,
       "day_high": 7025.14,
       "day_low": 6893.32,
       "year_high": 7844.52,
       "year_low": 6316.91,
-      "as_of": "2026-12-15T16:34:59.000-0500",
+      "as_of": "2026-12-15",
       "market_status": "REG_MKT",
       "instrument_name": "S&P 500 Index",
       "stale": false
@@ -5417,9 +5433,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           23106.427
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          23106.427
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -5435,13 +5455,13 @@
       "value": 23106.427,
       "change": -202.322,
       "change_pct": -0.87,
-      "prev_close": 23308.749,
+      "prev_close": 23106.427,
       "day_open": 23525.234,
       "day_high": 23543.523,
       "day_low": 23104.197,
       "year_high": 27722.75,
       "year_low": 20690.25,
-      "as_of": "2026-12-15T17:15:59.000-0500",
+      "as_of": "2026-12-15",
       "market_status": "REG_MKT",
       "instrument_name": "NASDAQ Composite",
       "stale": false
@@ -6451,9 +6471,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           25.4
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          25.4
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -6475,7 +6499,7 @@
       "day_low": 22.82,
       "year_high": 40.03,
       "year_low": 13.38,
-      "as_of": "2026-12-15T16:15:01.000-0500",
+      "as_of": "2026-12-15",
       "market_status": "REG_MKT",
       "instrument_name": "CBOE Volatility Index",
       "stale": false
@@ -7565,9 +7589,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           1.0757
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          1.0738
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -7580,16 +7608,16 @@
         "year_low": "yrloprice",
         "_symbol": "EUR="
       },
-      "value": 1.0757,
-      "change": -0.0005,
-      "change_pct": -0.0465,
+      "value": 1.0738,
+      "change": -0.0024,
+      "change_pct": -0.223,
       "prev_close": 1.0762,
       "day_open": 1.076,
       "day_high": 1.0769,
-      "day_low": 1.0758,
+      "day_low": 1.0738,
       "year_high": 1.21,
       "year_low": 1.07,
-      "as_of": "2026-12-15T20:58:00.000-0500",
+      "as_of": "2026-12-16T01:24:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "EUR/USD",
       "stale": false
@@ -8667,9 +8695,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           0.8679
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          0.8703
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:32+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -8682,16 +8714,16 @@
         "year_low": "yrloprice",
         "_symbol": "CHF="
       },
-      "value": 0.8679,
-      "change": 0.0003,
-      "change_pct": 0.0346,
+      "value": 0.8703,
+      "change": 0.0027,
+      "change_pct": 0.3112,
       "prev_close": 0.8676,
       "day_open": 0.8672,
-      "day_high": 0.8681,
+      "day_high": 0.871,
       "day_low": 0.8671,
       "year_high": 0.87,
       "year_low": 0.76,
-      "as_of": "2026-12-15T20:58:00.000-0500",
+      "as_of": "2026-12-16T01:24:00.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "USD/CHF",
       "stale": false
@@ -9765,9 +9797,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           3703.9
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          3701.7
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:32+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -9780,16 +9816,16 @@
         "year_low": "yrloprice",
         "_symbol": "@GC.1"
       },
-      "value": 3703.9,
-      "change": -34.2,
-      "change_pct": -0.91,
+      "value": 3701.7,
+      "change": -36.4,
+      "change_pct": -0.97,
       "prev_close": 3738.1,
       "day_open": 3725.0,
       "day_high": 3727.2,
-      "day_low": 3698.3,
+      "day_low": 3690.5,
       "year_high": 5586.2,
       "year_low": 3425.2,
-      "as_of": "2026-12-15T20:48:26.000-0500",
+      "as_of": "2026-12-16T01:14:21.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "Gold COMEX (Feb'27)",
       "stale": false
@@ -10863,9 +10899,13 @@
         [
           "2026-12-16T01:59:10+00:00",
           76.26
+        ],
+        [
+          "2026-12-16T06:25:12+00:00",
+          76.42
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:32+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -10878,16 +10918,16 @@
         "year_low": "yrloprice",
         "_symbol": "@CL.1"
       },
-      "value": 76.26,
-      "change": 0.18,
-      "change_pct": 0.24,
+      "value": 76.42,
+      "change": 0.34,
+      "change_pct": 0.45,
       "prev_close": 76.08,
       "day_open": 76.1,
-      "day_high": 76.44,
+      "day_high": 76.75,
       "day_low": 75.81,
       "year_high": 119.48,
       "year_low": 54.98,
-      "as_of": "2026-12-15T20:48:25.000-0500",
+      "as_of": "2026-12-16T01:14:18.000-0500",
       "market_status": "REG_MKT",
       "instrument_name": "WTI Crude (Jan'27)",
       "stale": false
@@ -11807,7 +11847,7 @@
           119.22
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:32+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -11828,9 +11868,9 @@
       "day_high": 0.0,
       "day_low": 0.0,
       "year_high": 243.37,
-      "year_low": 119.22,
+      "year_low": 119.11,
       "as_of": "2026-12-15",
-      "market_status": "REG_MKT",
+      "market_status": "PRE_MKT",
       "instrument_name": "NVIDIA Corporation",
       "stale": false
     },
@@ -12753,7 +12793,7 @@
           409.58
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:32+00:00",
       "field_map": {
         "value": "last",
         "change": "change",
@@ -12776,7 +12816,7 @@
       "year_high": 671.83,
       "year_low": 338.06,
       "as_of": "2026-12-15",
-      "market_status": "REG_MKT",
+      "market_status": "PRE_MKT",
       "instrument_name": "VanEck Semiconductor ETF",
       "stale": false
     },
@@ -13700,11 +13740,11 @@
         ]
       ],
       "value": 59.41573607448219,
-      "fetched_at": "2026-12-16T01:58:29+00:00",
+      "fetched_at": "2026-12-16T06:24:31+00:00",
       "as_of": "2026-12-15",
-      "prev_close": 58.64060544800117,
-      "change": 0.7751306264810225,
-      "change_pct": 1.3218325775445139,
+      "prev_close": 59.41573607448219,
+      "change": 0.0,
+      "change_pct": 0.0,
       "stale": false
     },
     {
@@ -13870,7 +13910,7 @@
           3.85
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:38+00:00",
+      "fetched_at": "2026-12-16T06:24:41+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "784"
@@ -14052,7 +14092,7 @@
           1.01
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:46+00:00",
+      "fetched_at": "2026-12-16T06:24:50+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "783"
@@ -14142,7 +14182,7 @@
           361.807
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:47+00:00",
+      "fetched_at": "2026-12-16T06:24:51+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "1",
@@ -14230,7 +14270,7 @@
           467.446
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:48+00:00",
+      "fetched_at": "2026-12-16T06:24:53+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14306,7 +14346,7 @@
           587.971
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:49+00:00",
+      "fetched_at": "2026-12-16T06:24:54+00:00",
       "field_map": {
         "_provider": "sec/companyconcept",
         "_filers": "4",
@@ -14355,7 +14395,7 @@
         ]
       ],
       "value": 79.50154004194084,
-      "fetched_at": "2026-12-16T01:58:48+00:00",
+      "fetched_at": "2026-12-16T06:24:53+00:00",
       "as_of": "2026-03-31",
       "prev_close": 69.12281762413163,
       "change": 10.378722417809215,
@@ -14525,7 +14565,7 @@
           3.6770105083888227
         ]
       ],
-      "fetched_at": "2026-12-16T01:58:59+00:00",
+      "fetched_at": "2026-12-16T06:25:02+00:00",
       "field_map": {
         "_transform": "yoy over 12 observations",
         "_provider": "fred/fredgraph.csv",
@@ -14708,7 +14748,7 @@
           1.06989787224991
         ]
       ],
-      "fetched_at": "2026-12-16T01:59:10+00:00",
+      "fetched_at": "2026-12-16T06:25:12+00:00",
       "field_map": {
         "_provider": "fred/fredgraph.csv",
         "_observations": "846"
